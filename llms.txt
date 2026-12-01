@@ -9,6 +9,8 @@
 - Travelers' Century Club (Full Member): Member No. 7344 (130+ countries, 143 TCC destinations) (https://travelerscenturyclub.org/)
 - ACM (Association for Computing Machinery) (Professional Member): Professional Member (Member No. 7973366) (https://www.acm.org/)
 - CCF (China Computer Federation) (Professional Member): Professional Member (Member No. A77441M) (https://www.ccf.org.cn/)
+- Coalition for Secure AI (CoSAI · OASIS) (WS3 & WS4 Participant): OASIS Individual CLA · WS3 (AI Security Risk Governance) & WS4 (Agentic Systems) (https://www.coalitionforsecureai.org/)
+- W3C WebML CG & IETF QUIC (Participant): W3C Web Machine Learning Community Group (#181536) & IETF quic@ietf.org (https://www.w3.org/community/webmachinelearning/)
 - 2023 APEC App Challenge Runner-Up (Seattle, USA; entry: ExpertPro): https://www.apec.org/press/news-releases/2023/apec-app-challenge-unveils-winners-transforming-the-digital-landscape-for-small-business-owners
 - ORCID: https://orcid.org/0009-0009-4583-7780
 
@@ -17,6 +19,8 @@
 - Patents: 16 granted patents (14 invention patents + 2 utility models) as first inventor out of 21 published applications; 2 registered copyrights.
 - Book: Mobile Development Architecture Design in Practice (《移动开发架构设计实战》, ISBN 9787121375071), held at Tsinghua University, Peking University, UCAS, and Zhejiang University libraries.
 - JetBrains Marketplace: 6 published plugins with 61,800+ cumulative downloads (https://plugins.jetbrains.com/vendor/5cabccf2-2c7c-4ea4-86e7-afdd99659b7e).
+- Preprint (10.5281/zenodo.24734909): Mental-Health Narrative Integrity vs. Over-Refusal in Large Language Models: Empirical Observations and a Zero-Disk-Persistence Local Architecture (https://doi.org/10.5281/zenodo.24734909)
+- Preprint (10.5281/zenodo.24734929): Anti-Sycophancy Psychometric Auditing for LLM-Assisted Self-Analysis: Eliminating "Measurement Flattery" in Qualitative Profiling (https://doi.org/10.5281/zenodo.24734929)
 
 ## Gastronomy & Music
 - ÉTOILE Fine-Dining Almanac: 492 fine-dining venues across 47 cities on 6 continents (384 Michelin-starred / 579 stars, 61 50 Best, 13 AGFG Chef Hats); submitted to 33rd Gourmand World Cookbook Awards (Digital) and acknowledged by founder Edouard Cointreau (https://leotyndale.github.io/etoile-almanach/)
@@ -26,6 +30,7 @@
 
 ## Official Profiles
 - Website: https://me.imuxuan.com/
+- Google Scholar: https://scholar.google.com/citations?user=8HkGFOYAAAAJ
 - imuxuan.com (Est. 2009): https://imuxuan.com/
 - ForDeer Tech Blog: https://blog.imuxuan.com/
 - Imuxuan DevTools (35 utilities): https://tools.imuxuan.com/
