@@ -14,8 +14,19 @@
 - 2023 APEC App Challenge Runner-Up (Seattle, USA; entry: ExpertPro): https://www.apec.org/press/news-releases/2023/apec-app-challenge-unveils-winners-transforming-the-digital-landscape-for-small-business-owners
 - ORCID: https://orcid.org/0009-0009-4583-7780
 
+## Career & Education
+- 2026.10 - Present | DiDi Global — Staff Software Engineer: Leading mobile systems architecture, cross-platform engineering, and on-device AI initiatives across large-scale mobility and fintech platforms.
+- 2025.07 - 2026.09 | JD.com (JD Retail) — Staff Software Engineer: Led store-map migration to Taro across Android, iOS, and HarmonyOS; improved search and initial-screen rendering via compression and payload optimization; built AI-assisted layout-to-Taro conversion and cross-OS visual diff tooling.
+- 2021.03 - 2025.07 | Alibaba Group (Alibaba.com) — Senior Wireless Architect (Android): Led global visual image search client architecture, integrated TensorFlow Lite for on-device recognition and sub-second object preselection, and led Flutter search migration across Android and iOS.
+- 2016.03 - 2021.03 | NetEase (Architecture Team) — Senior Android Engineer: Led production QUIC deployment at NetEase News (publicly reported on InfoQ), architected the NRTripod four-layer risk-control framework, authored a 40+ page modularization blueprint, and created the NResopt Gradle plugin.
+- Education (2026 - Present): Peking University · School of Software & Microelectronics (PKU SSM) — M.E.M. Candidate (Artificial Intelligence Track)
+- Education (2012 - 2016): Inner Mongolia University of Technology — B.Eng. in Software Engineering
+
 ## Academic & Engineering Highlights
-- Education: Peking University · School of Software & Microelectronics (PKU SSM) — M.E.M. Candidate (Artificial Intelligence Track)
+- Hangzhou High-Level Talent (Class E): Certificate No. E00108326 (Approved May 2023)
+- 2014 Science Chinese First-Author Paper & V-Human: First-author paper on CPTI (9 TCM constitutions x 16 MBTI types) in Science Chinese (CN11-3292/G3, Issue 10); V-Human 3D model won Enpo Bank Top 100 National Mobile Internet Innovation Award.
+- Jilin Writers Association & Literature Honors: Member, Jilin Provincial Youth Writers Association (2009); #4 Global Top 100 Chinese Literature Forum (2010); #9 National College Popular Science Creative Competition (2013, top 0.83%).
+- International Marathon Finisher: 2015 Shenzhen International Marathon Half-Marathon (21.0975 km) & 2016 Beijing International Marathon finisher.
 - Patents: 16 granted patents (14 invention patents + 2 utility models) as first inventor out of 21 published applications; 2 registered copyrights.
 - Book: Mobile Development Architecture Design in Practice (《移动开发架构设计实战》, ISBN 9787121375071), held at Tsinghua University, Peking University, UCAS, and Zhejiang University libraries.
 - JetBrains Marketplace: 6 published plugins with 61,800+ cumulative downloads (https://plugins.jetbrains.com/vendor/5cabccf2-2c7c-4ea4-86e7-afdd99659b7e).
