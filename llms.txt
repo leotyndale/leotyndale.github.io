@@ -10,7 +10,12 @@
 - ACM (Association for Computing Machinery) (Professional Member): Professional Member (Member No. 7973366) (https://www.acm.org/)
 - CCF (China Computer Federation) (Professional Member): Professional Member (Member No. A77441M) (https://www.ccf.org.cn/)
 - Coalition for Secure AI (CoSAI · OASIS) (WS3 & WS4 Participant): OASIS Individual CLA · WS3 (AI Security Risk Governance) & WS4 (Agentic Systems) (https://www.coalitionforsecureai.org/)
-- W3C WebML CG & IETF QUIC (Participant): W3C Web Machine Learning Community Group (#181536) & IETF quic@ietf.org (https://www.w3.org/community/webmachinelearning/)
+- W3C WebML CG & IETF QUIC (Participant): W3C Web Machine Learning Community Group (#181536) & IETF (quic, masque, cfrg, tls, httpbis) (https://www.w3.org/community/webmachinelearning/)
+- AAAS (American Association for the Advancement of Science) (Member (Section T)): Section T (Information, Computing & Communication), Member No. 61348066 (https://www.aaas.org/)
+- ORSC (Operations Research Society of China) (Member): Member (Member No. S390038146M) (https://www.orsc.org.cn/)
+- CACR (Chinese Association for Cryptologic Research) (Student Member): Student Member (Approved Dec 2026) (https://www.cacrnet.org.cn/)
+- CSIG (China Society of Image and Graphics) (Ordinary Member): Ordinary Member (Approved Dec 2026) (https://www.csig.org.cn/)
+- CAAI (Chinese Association for Artificial Intelligence) (Student Member): Student Member #CAAI2026C12838 (4 technical committees incl. AI Ethics & Governance, AI & Safety) (https://www.caai.cn/)
 - 2023 APEC App Challenge Runner-Up (Seattle, USA; entry: ExpertPro): https://www.apec.org/press/news-releases/2023/apec-app-challenge-unveils-winners-transforming-the-digital-landscape-for-small-business-owners
 - ORCID: https://orcid.org/0009-0009-4583-7780
 
