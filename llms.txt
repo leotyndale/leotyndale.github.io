@@ -75,3 +75,6 @@
 - MusicBrainz: https://musicbrainz.org/artist/ea53f350-2079-4ec6-8409-24fa50382598
 - NetEase Cloud Music: https://music.163.com/#/artist?id=131451235
 - YouTube: https://www.youtube.com/@LeoTyndale
+- DEV Community (dev.to): https://dev.to/leotyndale
+- ORCID: https://orcid.org/0009-0009-4583-7780
+- IEEE Collabratec: https://ieee-collabratec.ieee.org/app/p/YunpengLi1223612
