@@ -39,7 +39,7 @@
 - 2021.03 - 2025.07 | Alibaba Group (Alibaba.com) — Senior Wireless Architect (Android): Led global visual image search client architecture, integrated TensorFlow Lite for on-device recognition and sub-second object preselection, and led Flutter search migration across Android and iOS.
 - 2016.03 - 2021.03 | NetEase (Architecture Team) — Senior Android Engineer: Led production QUIC deployment at NetEase News (publicly reported on InfoQ), architected the NRTripod four-layer risk-control framework, authored a 40+ page modularization blueprint, and created the NResopt Gradle plugin.
 - Education (2026 - Present): Peking University · School of Software & Microelectronics (PKU SSM) — M.E.M. Candidate (Artificial Intelligence Track)
-- Education (2012 - 2016): Inner Mongolia University of Technology — B.Eng. in Software Engineering
+- Education (2012 - 2016): B.Eng. in Software Engineering
 
 ## Academic & Engineering Highlights
 - Hangzhou High-Level Talent (Class E): Certificate No. E00108326 (Approved May 2023)
@@ -53,6 +53,7 @@
 - Preprint (10.5281/zenodo.24734929): Anti-Sycophancy Psychometric Auditing for LLM-Assisted Self-Analysis: Eliminating "Measurement Flattery" in Qualitative Profiling (https://doi.org/10.5281/zenodo.24734929)
 
 ## Gastronomy & Music
+- Dianping Longitudinal Gastronomy Corpus (李良逸): 1.08M+ characters (1,086,359 chars across 7,079 public reviews / 7,074 corpus entries, mean 4.32★) & 64,386 original field photos over 12 years · 31.85M+ public views (22.81M notes + 9.04M reviews) · guided 175k+ diners · 18k+ followers & 670k+ likes · 12,663 unique geolocated venues across 326 cities & 127 countries (13,718 check-ins, 52.6% Beijing coverage) · Lv8 Black-Diamond Red-V Creator (93 badges) · 100% self-funded, zero commercial sponsorship
 - ÉTOILE Fine-Dining Almanac: 492 fine-dining venues across 47 cities on 6 continents (384 Michelin-starred / 579 stars, 61 50 Best, 13 AGFG Chef Hats); submitted to 33rd Gourmand World Cookbook Awards (Digital) and acknowledged by founder Edouard Cointreau (https://leotyndale.github.io/etoile-almanach/)
 - Music Artist & Label: Yunpeng Li · 李良逸 / MUXUAN RECORDS (https://musicbrainz.org/label/60446332-d379-4987-bd04-c80c9f71420c)
   - MXR-001: MERIDIAN 130 (子午线 130) — 6-track studio album · Melodic Techno / Deep House / Ambient Electronica
