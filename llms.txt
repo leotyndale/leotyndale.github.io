@@ -42,7 +42,7 @@
 - 2025.07 - 2026.09 | JD.com (JD Retail) — Staff Software Engineer
 - 2021.03 - 2025.07 | Alibaba Group (Alibaba.com) — Senior Wireless Architect (Android)
 - 2016.03 - 2021.03 | NetEase (Architecture Team) — Senior Android Engineer
-- Education (2026 - Present): Peking University · School of Software & Microelectronics (PKU SSM) — M.E.M. Candidate (Artificial Intelligence Track)
+- Education (2026 - Present): Peking University · School of Software & Microelectronics (PKU SSM) — Master's Candidate (Artificial Intelligence Track)
 - Education (2012 - 2016): B.Eng. in Software Engineering
 
 ## Academic & Engineering Highlights
