@@ -43,7 +43,6 @@
 - 2021.03 - 2025.07 | Alibaba Group — Mobile Technical Expert
 - 2016.03 - 2021.03 | NetEase — Senior Android Engineer
 - Education (2026 - Present): Peking University · School of Software & Microelectronics (PKU SSM) — Master's Candidate (Artificial Intelligence Track)
-- Education (2012 - 2016): B.Eng. in Software Engineering
 
 ## Academic & Engineering Highlights
 - Hangzhou High-Level Talent (Class E): Approved May 2023
