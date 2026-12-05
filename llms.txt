@@ -4,36 +4,36 @@
 
 ## Verified Memberships & Honors
 - Google Developer Expert (Android) (Expert): 4th in Greater China, 122nd globally (https://developers.google.com/profile/u/fly)
-- Sigma Xi, The Scientific Research Honor Society (Full Member): Full Member (Member No. 20269996684, Elected Dec 2026) (https://www.sigmaxi.org/)
-- IEEE (Member): Member (Member No. 103016257, R10 Beijing Section), Young Professionals, SIGHT, and 8 IEEE Technical Councils (https://ieee-collabratec.ieee.org/app/p/YunpengLi1223612)
-- Travelers' Century Club (Full Member): Member No. 7344 (130+ countries, 143 TCC destinations) (https://travelerscenturyclub.org/)
-- ACM (Association for Computing Machinery) (Professional Member): Professional Member (Member No. 7973366) (https://www.acm.org/)
-- CCF (China Computer Federation) (Professional Member): Professional Member (Member No. A77441M) (https://www.ccf.org.cn/)
-- AAAS (American Association for the Advancement of Science) (Member (Section T)): Section T (Information, Computing & Communication), Member No. 61348066 (https://www.aaas.org/)
-- American Physical Society (APS) (Student Member): Student Member (#62260338) (https://www.aps.org/)
-- American Statistical Association (ASA) (Member): Member #280104 (Developing Country Resident, Active through 2027-12-31) (https://www.amstat.org/)
-- ORSC (Operations Research Society of China) (Member): Member (Member No. S390038146M) (https://www.orsc.org.cn/)
-- CACR (Chinese Association for Cryptologic Research) (Student Member): Student Member (Cert No. CACR-P-2603069, Approved Dec 2026) (https://www.cacrnet.org.cn/)
+- Sigma Xi, The Scientific Research Honor Society (Full Member): Full Member (Elected Dec 2026) (https://www.sigmaxi.org/)
+- IEEE (Member): Member (R10 Beijing Section), Young Professionals, SIGHT, and 8 IEEE Technical Councils (https://ieee-collabratec.ieee.org/app/p/YunpengLi1223612)
+- Travelers' Century Club (Full Member): Full Member (130+ countries, 143 TCC destinations) (https://travelerscenturyclub.org/)
+- ACM (Association for Computing Machinery) (Professional Member): Professional Member (https://www.acm.org/)
+- CCF (China Computer Federation) (Professional Member): Professional Member (https://www.ccf.org.cn/)
+- AAAS (American Association for the Advancement of Science) (Member (Section T)): Member (Section T: Information, Computing & Communication) (https://www.aaas.org/)
+- American Physical Society (APS) (Student Member): Student Member (https://www.aps.org/)
+- American Statistical Association (ASA) (Member): Member (Developing Country Resident, Active through 2027-12-31) (https://www.amstat.org/)
+- ORSC (Operations Research Society of China) (Member): Member (https://www.orsc.org.cn/)
+- CACR (Chinese Association for Cryptologic Research) (Student Member): Student Member (Approved Dec 2026) (https://www.cacrnet.org.cn/)
 - CSIG (China Society of Image and Graphics) (Ordinary Member): Ordinary Member (Approved Dec 2026) (https://www.csig.org.cn/)
-- CAAI (Chinese Association for Artificial Intelligence) (Student Member): Student Member #CAAI2026C12838 (4 technical committees incl. AI Ethics & Governance, AI & Safety) (https://www.caai.cn/)
+- CAAI (Chinese Association for Artificial Intelligence) (Student Member): Student Member (4 technical committees incl. AI Ethics & Governance, AI & Safety) (https://www.caai.cn/)
 - Python Software Foundation (PSF) (Basic Member): Basic Member (https://www.python.org/psf/)
 - Coalition for Secure AI (CoSAI · OASIS) (WS3 & WS4 Participant): OASIS Individual CLA · WS3 (AI Security Risk Governance) & WS4 (Agentic Systems) (https://www.coalitionforsecureai.org/)
 - Cloud Security Alliance (CSA) (Research WG Volunteer Contributor & Open Peer Reviewer): Research WG Volunteer Contributor & Open Peer Reviewer (AI Safety & AARM WGs; 5 peer-review comments submitted on Cyber Defender Models v0.4, 2026-12-05) (https://cloudsecurityalliance.org/research/working-groups/ai-safety)
 - OpenSSF (Linux Foundation) (Working Group Contributor): Working Group Contributor (AI/ML Security WG & SAFE-MCP SIG) (https://openssf.org/groups/ai-ml-security/)
-- W3C WebML CG & IETF QUIC (Participant): W3C Web Machine Learning Community Group (#181536) & IETF (quic, masque, cfrg, tls, httpbis) (https://www.w3.org/community/webmachinelearning/)
+- W3C WebML CG & IETF QUIC (Participant): W3C Web Machine Learning Community Group & IETF (quic, masque, cfrg, tls, httpbis) (https://www.w3.org/community/webmachinelearning/)
 - WHO-ITU-WIPO Global Initiative on AI for Health (GI-AI4H) (Participant): Approved participant across 4 working groups: fgai4h, fgeai, fgai4htgpsy (Psychiatry), and fgai4htgtm (Traditional Medicine) (https://www.itu.int/en/ITU-T/focusgroups/ai4h/)
 - ITU-T Focus Group (FG-TIDA) (Participant): Approved participant across all 4 working groups (fgtida, fgtidawg0, fgtidawg1, fgtidawg2) (https://www.itu.int/en/ITU-T/focusgroups/)
 - APNIC Policy SIG (Community Participant): Active community participant in Asia-Pacific internet resource policy forum (sig-policy) (https://orbit.apnic.net/postorius/lists/sig-policy.lists.apnic.net/)
-- Asian Development Bank (ADB) CMS (Registered Individual Consultant): Registered Individual Consultant in ADB Consultant Management System (CMS #294819, IT) (https://cms.adb.org/)
+- Asian Development Bank (ADB) CMS (Registered Individual Consultant): Registered Individual Consultant in ADB Consultant Management System (IT) (https://cms.adb.org/)
 - GA4GH (Global Alliance for Genomics and Health) (Individual Contributor & Work Stream Participant): Individual Contributor & Work Stream Participant (AI Work Stream) (https://www.ga4gh.org/what-we-do/work-streams/)
 - Internet Society (ISOC) (Global Individual Member): Global Individual Member (Cybersecurity SIG) (https://www.internetsociety.org/)
 - Research Data Alliance (RDA) & INGSA (Member): RDA Individual Member (3 AI working groups) & INGSA Member (https://www.rd-alliance.org/)
 - JMIR Publications Peer Reviewer (Peer Reviewer): ORCID-linked Peer Reviewer (first review ms#115313 submitted) (https://www.jmir.org/)
-- PeerJ & PeerJ Computer Science (Volunteer Reviewer Pool (#406023)): Volunteer Reviewer Pool (#406023, Reviewer Match Pool, ORCID 0009-0009-4583-7780 linked) (https://peerj.com/reviewer-match)
+- PeerJ & PeerJ Computer Science (Volunteer Reviewer Pool): Volunteer Reviewer Pool (Reviewer Match Pool, ORCID 0009-0009-4583-7780 linked) (https://peerj.com/reviewer-match)
 - JOSS (Journal of Open Source Software) (Volunteer Software Reviewer): Volunteer Software Reviewer (JOSS Reviewer Pool) (https://joss.theoj.org/)
 - PREreview (ORCID-Verified Open Preprint Reviewer): ORCID-Verified Open Preprint Reviewer (https://prereview.org/)
 - OAD (Opinionated About Dining) (Registered Reviewer): Registered Reviewer (275 Fine-Dining Reviews) (https://www.oadguides.com/)
-- NomadMania (Member #89478): Profile #89478 (127 UN countries / 130 NM entries logged) (https://nomadmania.com/profile/89478/)
+- NomadMania (Verified Member): Verified Profile (127 UN countries / 130 NM entries logged) (https://nomadmania.com/profile/89478/)
 - 2023 APEC App Challenge Runner-Up (Seattle, USA; entry: ExportPro): https://www.apec.org/press/news-releases/2023/apec-app-challenge-unveils-winners-transforming-the-digital-landscape-for-small-business-owners
 - ORCID: https://orcid.org/0009-0009-4583-7780
 
@@ -46,7 +46,7 @@
 - Education (2012 - 2016): B.Eng. in Software Engineering
 
 ## Academic & Engineering Highlights
-- Hangzhou High-Level Talent (Class E): Certificate No. E00108326 (Approved May 2023)
+- Hangzhou High-Level Talent (Class E): Approved May 2023
 - 2014 Science Chinese First-Author Paper & V-Human: First-author paper on CPTI (9 TCM constitutions x 16 MBTI types) in Science Chinese (CN11-3292/G3, Issue 10); V-Human 3D model won Enpo Bank Top 100 National Mobile Internet Innovation Award.
 - Jilin Writers Association & Literature Honors: Member, Jilin Provincial Youth Writers Association (2009); #4 Global Top 100 Chinese Literature Forum (2010); #9 National College Popular Science Creative Competition (2013, top 0.83%).
 - International Marathon Finisher: 2015 Shenzhen International Marathon Half-Marathon (21.0975 km) & 2016 Beijing International Marathon finisher.
