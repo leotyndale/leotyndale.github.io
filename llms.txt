@@ -18,10 +18,10 @@
 - CAAI (Chinese Association for Artificial Intelligence) (Student Member): Student Member #CAAI2026C12838 (4 technical committees incl. AI Ethics & Governance, AI & Safety) (https://www.caai.cn/)
 - Python Software Foundation (PSF) (Basic Member): Basic Member (https://www.python.org/psf/)
 - Coalition for Secure AI (CoSAI · OASIS) (WS3 & WS4 Participant): OASIS Individual CLA · WS3 (AI Security Risk Governance) & WS4 (Agentic Systems) (https://www.coalitionforsecureai.org/)
-- Cloud Security Alliance (CSA) (Research WG Volunteer Contributor & Open Peer Reviewer): Research WG Volunteer Contributor & Open Peer Reviewer (AI Safety & AARM WGs; Cyber Defender Models v0.4) (https://cloudsecurityalliance.org/research/working-groups/ai-safety)
+- Cloud Security Alliance (CSA) (Research WG Volunteer Contributor & Open Peer Reviewer): Research WG Volunteer Contributor & Open Peer Reviewer (AI Safety & AARM WGs; 5 peer-review comments submitted on Cyber Defender Models v0.4, 2026-12-05) (https://cloudsecurityalliance.org/research/working-groups/ai-safety)
 - OpenSSF (Linux Foundation) (Working Group Contributor): Working Group Contributor (AI/ML Security WG & SAFE-MCP SIG) (https://openssf.org/groups/ai-ml-security/)
 - W3C WebML CG & IETF QUIC (Participant): W3C Web Machine Learning Community Group (#181536) & IETF (quic, masque, cfrg, tls, httpbis) (https://www.w3.org/community/webmachinelearning/)
-- WHO-ITU-WIPO Global Initiative on AI for Health (GI-AI4H) (Participant): Approved participant across fgai4h, fgeai, fgai4htgpsy (Psychiatry), and fgai4htgtm (Traditional Medicine) (https://www.itu.int/en/ITU-T/focusgroups/ai4h/)
+- WHO-ITU-WIPO Global Initiative on AI for Health (GI-AI4H) (Participant): Approved participant across 4 working groups: fgai4h, fgeai, fgai4htgpsy (Psychiatry), and fgai4htgtm (Traditional Medicine) (https://www.itu.int/en/ITU-T/focusgroups/ai4h/)
 - ITU-T Focus Group (FG-TIDA) (Participant): Approved participant across all 4 working groups (fgtida, fgtidawg0, fgtidawg1, fgtidawg2) (https://www.itu.int/en/ITU-T/focusgroups/)
 - APNIC Policy SIG (Community Participant): Active community participant in Asia-Pacific internet resource policy forum (sig-policy) (https://orbit.apnic.net/postorius/lists/sig-policy.lists.apnic.net/)
 - Asian Development Bank (ADB) CMS (Registered Individual Consultant): Registered Individual Consultant in ADB Consultant Management System (CMS #294819, IT) (https://cms.adb.org/)
@@ -29,6 +29,7 @@
 - Internet Society (ISOC) (Global Individual Member): Global Individual Member (Cybersecurity SIG) (https://www.internetsociety.org/)
 - Research Data Alliance (RDA) & INGSA (Member): RDA Individual Member (3 AI working groups) & INGSA Member (https://www.rd-alliance.org/)
 - JMIR Publications Peer Reviewer (Peer Reviewer): ORCID-linked Peer Reviewer (first review ms#115313 submitted) (https://www.jmir.org/)
+- PeerJ & PeerJ Computer Science (Volunteer Reviewer Pool (#406023)): Volunteer Reviewer Pool (#406023, Reviewer Match Pool, ORCID 0009-0009-4583-7780 linked) (https://peerj.com/reviewer-match)
 - JOSS (Journal of Open Source Software) (Volunteer Software Reviewer): Volunteer Software Reviewer (JOSS Reviewer Pool) (https://joss.theoj.org/)
 - PREreview (ORCID-Verified Open Preprint Reviewer): ORCID-Verified Open Preprint Reviewer (https://prereview.org/)
 - OAD (Opinionated About Dining) (Registered Reviewer): Registered Reviewer (275 Fine-Dining Reviews) (https://www.oadguides.com/)
@@ -55,9 +56,32 @@
 - Preprint (10.5281/zenodo.24734909): Mental-Health Narrative Integrity vs. Over-Refusal in Large Language Models: Empirical Observations and a Zero-Disk-Persistence Local Architecture (https://doi.org/10.5281/zenodo.24734909)
 - Preprint (10.5281/zenodo.24734929): Anti-Sycophancy Psychometric Auditing for LLM-Assisted Self-Analysis: Eliminating "Measurement Flattery" in Qualitative Profiling (https://doi.org/10.5281/zenodo.24734929)
 
+## Open Source Projects
+- mobile-agent-skills (https://github.com/leotyndale/mobile-agent-skills): Production mobile AI agent skills for Claude Code, Cursor, Codex, and Antigravity
+- model-brace (https://github.com/leotyndale/model-brace): Zero-token, cache-aware habit coach for AI model & reasoning-effort selection across Antigravity, Claude Code, and Codex CLI
+- parity-patrol (https://github.com/leotyndale/parity-patrol): AI-driven low-cost H5 vs Native visual & layout parity patrol engine
+- chat-memory-mcp (https://github.com/leotyndale/chat-memory-mcp): Local-first Rust SQLite FTS5 memory layer & MCP unifying Cursor, Antigravity, Codex, and ChatGPT
+- mental-health-over-refusal-bench (https://github.com/leotyndale/mental-health-over-refusal-bench): Bilingual T0-T4 benchmark suite v0.3.0 (120 prompts / 720 live evaluations) for Mental-Health Over-Refusal & Anti-Sycophancy Auditing in LLMs
+- dianping-review-exporter (https://github.com/leotyndale/dianping-review-exporter): Zero-dependency Chrome CDP personal review archiver for Dianping powering a 1.08M-character longitudinal corpus
+- pptx-morph (https://github.com/leotyndale/pptx-morph): Keynote/QCon-grade native PowerPoint Morph engine for python-pptx and AI Agents
+- EnFloatingView (https://github.com/leotyndale/EnFloatingView): Permission-free in-app floating view for Android (1.2k+ stars, Compose-ready)
+- AppArchitecture (https://github.com/leotyndale/AppArchitecture): 2026 Mobile Architecture Engineering Playbook & companion source code
+- etoile-almanach (https://github.com/leotyndale/etoile-almanach): Open-source Michelin & World's 50 Best personal gastronomy almanac template
+- ExportPro (https://github.com/leotyndale/ExportPro): Official Android client source code for ExportPro — 2023 APEC App Challenge Global Runner-Up (Seattle)
+- EnCrashWhiteList (https://github.com/leotyndale/EnCrashWhiteList): Android ROM crash allowlist & Looper.loop defensive governance
+- EnDebugBubble (https://github.com/leotyndale/EnDebugBubble): Permission-free in-app floating debug bubble & live memory monitor
+- EnLastLineNoSpaceTextView (https://github.com/leotyndale/EnLastLineNoSpaceTextView): Removes trailing lineSpacingExtra whitespace in Android TextView
+- EnViewSelector (https://github.com/leotyndale/EnViewSelector): Lightweight text selector & fill widget for Android
+- EnVisibility (https://github.com/leotyndale/EnVisibility): Lightweight Android View visibility state listener & helper utility (Archived)
+- enwolf (https://github.com/leotyndale/enwolf): Early Android security & app scanner client (Software Copyright 2014SR195945, Archived)
+
 ## Gastronomy & Music
 - Dianping Longitudinal Gastronomy Corpus (李良逸): 1.08M+ characters (1,086,359 chars across 7,079 public reviews / 7,074 corpus entries, mean 4.32★) & 64,386 original field photos over 12 years · 31.85M+ public views (22.81M notes + 9.04M reviews) · guided 175k+ diners · 18k+ followers & 670k+ likes · 12,663 unique geolocated venues across 326 cities & 127 countries (13,718 check-ins, 52.6% Beijing coverage) · Lv8 Black-Diamond Red-V Creator (93 badges) · 100% self-funded, zero commercial sponsorship
 - ÉTOILE Fine-Dining Almanac: 492 fine-dining venues across 47 cities on 6 continents (384 Michelin-starred / 579 stars, 61 50 Best, 13 AGFG Chef Hats); submitted to 33rd Gourmand World Cookbook Awards (Digital) and acknowledged by founder Edouard Cointreau (https://leotyndale.github.io/etoile-almanach/)
+- ÉTOILE 2026 Culinary Field Guides Index: https://me.imuxuan.com/etoile-almanach/guides/
+  - The Étoile Fieldwork Methodology: Auditing 492 Fine-Dining Rooms Without PR or Sponsorship (2026) (2026-12-05): https://me.imuxuan.com/etoile-almanach/guides/etoile-fieldwork-methodology-492-venues-2026.html
+  - Mapping 47 Cities Across Six Continents: Global Michelin Spatial Density Guide (2026) (2026-12-05): https://me.imuxuan.com/etoile-almanach/guides/global-michelin-spatial-density-guide-2026.html
+  - East Asia vs. Europe Fine-Dining Field Guide: Reservation Mechanics, Service Pacing & Solo-Diner Parity (2026) (2026-12-05): https://me.imuxuan.com/etoile-almanach/guides/east-asia-vs-europe-fine-dining-field-guide-2026.html
 - Music Artist & Label: Yunpeng Li · 李良逸 / MUXUAN RECORDS (https://musicbrainz.org/label/60446332-d379-4987-bd04-c80c9f71420c)
   - MXR-001: MERIDIAN 130 (子午线 130) — 6-track studio album · Melodic Techno / Deep House / Ambient Electronica
   - MXR-002: TRANSIT & RESPITE (过境与喘息) — 6-track lossless SQ studio album
