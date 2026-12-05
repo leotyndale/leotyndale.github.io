@@ -1,21 +1,35 @@
 # Yunpeng Li (李云鹏 / Leo Tyndale / 李良逸)
 
-> Mobile & Cross-Platform Architect · Google Developer Expert (Android) · Sigma Xi Full Member · IEEE Member · Author · TCC Member
+> Mobile, Cross-Platform & On-Device AI Architect · Google Developer Expert (Android) · Sigma Xi Full Member · IEEE / ACM / CCF Member · Author · TCC Member
 
 ## Verified Memberships & Honors
 - Google Developer Expert (Android) (Expert): 4th in Greater China, 122nd globally (https://developers.google.com/profile/u/fly)
-- Sigma Xi, The Scientific Research Honor Society (Full Member): Full Member (Elected Dec 2026) (https://www.sigmaxi.org/)
-- IEEE (Member): IEEE Member (R10, Beijing Section), Young Professionals, SIGHT, and 8 IEEE Technical Councils (https://ieee-collabratec.ieee.org/app/p/YunpengLi1223612)
+- Sigma Xi, The Scientific Research Honor Society (Full Member): Full Member (Member No. 20269996684, Elected Dec 2026) (https://www.sigmaxi.org/)
+- IEEE (Member): Member (Member No. 103016257, R10 Beijing Section), Young Professionals, SIGHT, and 8 IEEE Technical Councils (https://ieee-collabratec.ieee.org/app/p/YunpengLi1223612)
 - Travelers' Century Club (Full Member): Member No. 7344 (130+ countries, 143 TCC destinations) (https://travelerscenturyclub.org/)
 - ACM (Association for Computing Machinery) (Professional Member): Professional Member (Member No. 7973366) (https://www.acm.org/)
 - CCF (China Computer Federation) (Professional Member): Professional Member (Member No. A77441M) (https://www.ccf.org.cn/)
-- Coalition for Secure AI (CoSAI · OASIS) (WS3 & WS4 Participant): OASIS Individual CLA · WS3 (AI Security Risk Governance) & WS4 (Agentic Systems) (https://www.coalitionforsecureai.org/)
-- W3C WebML CG & IETF QUIC (Participant): W3C Web Machine Learning Community Group (#181536) & IETF (quic, masque, cfrg, tls, httpbis) (https://www.w3.org/community/webmachinelearning/)
 - AAAS (American Association for the Advancement of Science) (Member (Section T)): Section T (Information, Computing & Communication), Member No. 61348066 (https://www.aaas.org/)
+- American Physical Society (APS) (Student Member): Student Member (#62260338) (https://www.aps.org/)
+- American Statistical Association (ASA) (Member): Member #280104 (Developing Country Resident, Active through 2027-12-31) (https://www.amstat.org/)
 - ORSC (Operations Research Society of China) (Member): Member (Member No. S390038146M) (https://www.orsc.org.cn/)
-- CACR (Chinese Association for Cryptologic Research) (Student Member): Student Member (Approved Dec 2026) (https://www.cacrnet.org.cn/)
+- CACR (Chinese Association for Cryptologic Research) (Student Member): Student Member (Cert No. CACR-P-2603069, Approved Dec 2026) (https://www.cacrnet.org.cn/)
 - CSIG (China Society of Image and Graphics) (Ordinary Member): Ordinary Member (Approved Dec 2026) (https://www.csig.org.cn/)
 - CAAI (Chinese Association for Artificial Intelligence) (Student Member): Student Member #CAAI2026C12838 (4 technical committees incl. AI Ethics & Governance, AI & Safety) (https://www.caai.cn/)
+- Python Software Foundation (PSF) (Basic Member): Basic Member (https://www.python.org/psf/)
+- Coalition for Secure AI (CoSAI · OASIS) (WS3 & WS4 Participant): OASIS Individual CLA · WS3 (AI Security Risk Governance) & WS4 (Agentic Systems) (https://www.coalitionforsecureai.org/)
+- Cloud Security Alliance (CSA) (Research WG Volunteer Contributor & Open Peer Reviewer): Research WG Volunteer Contributor & Open Peer Reviewer (AI Safety & AARM WGs; Cyber Defender Models v0.4) (https://cloudsecurityalliance.org/research/working-groups/ai-safety)
+- OpenSSF (Linux Foundation) (Working Group Contributor): Working Group Contributor (AI/ML Security WG & SAFE-MCP SIG) (https://openssf.org/groups/ai-ml-security/)
+- W3C WebML CG & IETF QUIC (Participant): W3C Web Machine Learning Community Group (#181536) & IETF (quic, masque, cfrg, tls, httpbis) (https://www.w3.org/community/webmachinelearning/)
+- WHO-ITU-WIPO Global Initiative on AI for Health (GI-AI4H) (Participant): Approved participant across fgai4h, fgeai, fgai4htgpsy (Psychiatry), and fgai4htgtm (Traditional Medicine) (https://www.itu.int/en/ITU-T/focusgroups/ai4h/)
+- GA4GH (Global Alliance for Genomics and Health) (Individual Contributor & Work Stream Participant): Individual Contributor & Work Stream Participant (AI Work Stream) (https://www.ga4gh.org/what-we-do/work-streams/)
+- Internet Society (ISOC) (Global Individual Member): Global Individual Member (Cybersecurity SIG) (https://www.internetsociety.org/)
+- Research Data Alliance (RDA) & INGSA (Member): RDA Individual Member (3 AI working groups) & INGSA Member (https://www.rd-alliance.org/)
+- JMIR Publications Peer Reviewer (Peer Reviewer): ORCID-linked Peer Reviewer (first review ms#115313 submitted) (https://www.jmir.org/)
+- JOSS (Journal of Open Source Software) (Volunteer Software Reviewer): Volunteer Software Reviewer (JOSS Reviewer Pool) (https://joss.theoj.org/)
+- PREreview (ORCID-Verified Open Preprint Reviewer): ORCID-Verified Open Preprint Reviewer (https://prereview.org/)
+- OAD (Opinionated About Dining) (Registered Reviewer): Registered Reviewer (275 Fine-Dining Reviews) (https://www.oadguides.com/)
+- NomadMania (Member #89478): Profile #89478 (127 UN countries / 130 NM entries logged) (https://nomadmania.com/profile/89478/)
 - 2023 APEC App Challenge Runner-Up (Seattle, USA; entry: ExpertPro): https://www.apec.org/press/news-releases/2023/apec-app-challenge-unveils-winners-transforming-the-digital-landscape-for-small-business-owners
 - ORCID: https://orcid.org/0009-0009-4583-7780
 
@@ -47,6 +61,10 @@
 ## Official Profiles
 - Website: https://me.imuxuan.com/
 - Google Scholar: https://scholar.google.com/citations?user=8HkGFOYAAAAJ
+- OpenAlex: https://openalex.org/authors/A5165860519
+- Wikidata (Person): https://www.wikidata.org/wiki/Q142387674
+- Wikidata (Book): https://www.wikidata.org/wiki/Q142387640
+- NomadMania: https://nomadmania.com/profile/89478/
 - imuxuan.com (Est. 2009): https://imuxuan.com/
 - ForDeer Tech Blog: https://blog.imuxuan.com/
 - Imuxuan DevTools (35 utilities): https://tools.imuxuan.com/
