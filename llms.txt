@@ -57,20 +57,20 @@
 - Preprint (10.5281/zenodo.24734929): Anti-Sycophancy Psychometric Auditing for LLM-Assisted Self-Analysis: Eliminating "Measurement Flattery" in Qualitative Profiling (https://doi.org/10.5281/zenodo.24734929)
 
 ## Open Source Projects
-- mobile-agent-skills (https://github.com/leotyndale/mobile-agent-skills): Production mobile AI agent skills for Claude Code, Cursor, Codex, and Antigravity
-- model-brace (https://github.com/leotyndale/model-brace): Zero-token, cache-aware habit coach for AI model & reasoning-effort selection across Antigravity, Claude Code, and Codex CLI
-- parity-patrol (https://github.com/leotyndale/parity-patrol): AI-driven low-cost H5 vs Native visual & layout parity patrol engine
-- chat-memory-mcp (https://github.com/leotyndale/chat-memory-mcp): Local-first Rust SQLite FTS5 memory layer & MCP unifying Cursor, Antigravity, Codex, and ChatGPT
-- mental-health-over-refusal-bench (https://github.com/leotyndale/mental-health-over-refusal-bench): Bilingual T0-T4 benchmark suite v0.3.0 (120 prompts / 720 live evaluations) for Mental-Health Over-Refusal & Anti-Sycophancy Auditing in LLMs
-- dianping-review-exporter (https://github.com/leotyndale/dianping-review-exporter): Zero-dependency Chrome CDP personal review archiver for Dianping powering a 1.08M-character longitudinal corpus
-- pptx-morph (https://github.com/leotyndale/pptx-morph): Keynote/QCon-grade native PowerPoint Morph engine for python-pptx and AI Agents
 - EnFloatingView (https://github.com/leotyndale/EnFloatingView): Permission-free in-app floating view for Android (1.2k+ stars, Compose-ready)
 - AppArchitecture (https://github.com/leotyndale/AppArchitecture): 2026 Mobile Architecture Engineering Playbook & companion source code
-- etoile-almanach (https://github.com/leotyndale/etoile-almanach): Open-source Michelin & World's 50 Best personal gastronomy almanac template
-- ExportPro (https://github.com/leotyndale/ExportPro): Official Android client source code for ExportPro — 2023 APEC App Challenge Global Runner-Up (Seattle)
 - EnCrashWhiteList (https://github.com/leotyndale/EnCrashWhiteList): Android ROM crash allowlist & Looper.loop defensive governance
 - EnDebugBubble (https://github.com/leotyndale/EnDebugBubble): Permission-free in-app floating debug bubble & live memory monitor
 - EnLastLineNoSpaceTextView (https://github.com/leotyndale/EnLastLineNoSpaceTextView): Removes trailing lineSpacingExtra whitespace in Android TextView
+- chat-memory-mcp (https://github.com/leotyndale/chat-memory-mcp): Local-first Rust SQLite FTS5 memory layer & MCP unifying Cursor, Antigravity, Codex, and ChatGPT
+- mental-health-over-refusal-bench (https://github.com/leotyndale/mental-health-over-refusal-bench): Bilingual T0-T4 benchmark suite v0.3.0 (120 prompts / 720 live evaluations) for Mental-Health Over-Refusal & Anti-Sycophancy Auditing in LLMs
+- mobile-agent-skills (https://github.com/leotyndale/mobile-agent-skills): Production mobile AI agent skills for Claude Code, Cursor, Codex, and Antigravity
+- parity-patrol (https://github.com/leotyndale/parity-patrol): AI-driven low-cost H5 vs Native visual & layout parity patrol engine
+- model-brace (https://github.com/leotyndale/model-brace): Zero-token, cache-aware habit coach for AI model & reasoning-effort selection across Antigravity, Claude Code, and Codex CLI
+- pptx-morph (https://github.com/leotyndale/pptx-morph): Keynote/QCon-grade native PowerPoint Morph engine for python-pptx and AI Agents
+- dianping-review-exporter (https://github.com/leotyndale/dianping-review-exporter): Zero-dependency Chrome CDP personal review archiver for Dianping powering a 1.08M-character longitudinal corpus
+- etoile-almanach (https://github.com/leotyndale/etoile-almanach): Open-source Michelin & World's 50 Best personal gastronomy almanac template
+- ExportPro (https://github.com/leotyndale/ExportPro): Official Android client source code for ExportPro — 2023 APEC App Challenge Global Runner-Up (Seattle)
 - EnViewSelector (https://github.com/leotyndale/EnViewSelector): Lightweight text selector & fill widget for Android
 - EnVisibility (https://github.com/leotyndale/EnVisibility): Lightweight Android View visibility state listener & helper utility (Archived)
 - enwolf (https://github.com/leotyndale/enwolf): Early Android security & app scanner client (Software Copyright 2014SR195945, Archived)
