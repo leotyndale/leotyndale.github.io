@@ -16,6 +16,8 @@
 - CACR (Chinese Association for Cryptologic Research) (Student Member): Student Member (Approved Dec 2026) (https://www.cacrnet.org.cn/)
 - CSIG (China Society of Image and Graphics) (Ordinary Member): Ordinary Member (Approved Dec 2026) (https://www.csig.org.cn/)
 - CAAI (Chinese Association for Artificial Intelligence) (Student Member): Student Member (4 technical committees incl. AI Ethics & Governance, AI & Safety) (https://www.caai.cn/)
+- CIPS (Chinese Information Processing Society of China) (Student Member): Student Member (#B22S85645, Active Dec 2026 – Dec 2027) (https://www.cipsc.org.cn/)
+- Audio Engineering Society (AES) (Student Member): Student Member (#2054801, Active Dec 2026 – Dec 2027) (https://www.aes.org/)
 - Python Software Foundation (PSF) (Basic Member): Basic Member (https://www.python.org/psf/)
 - Coalition for Secure AI (CoSAI · OASIS) (WS3 & WS4 Participant): OASIS Individual CLA · WS3 (AI Security Risk Governance) & WS4 (Agentic Systems) (https://www.coalitionforsecureai.org/)
 - Cloud Security Alliance (CSA) (Research WG Volunteer Contributor & Open Peer Reviewer): Research WG Volunteer Contributor & Open Peer Reviewer (AI Safety & AARM WGs; 5 peer-review comments submitted on Cyber Defender Models v0.4, 2026-12-05) (https://cloudsecurityalliance.org/research/working-groups/ai-safety)
