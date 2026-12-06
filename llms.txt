@@ -56,6 +56,9 @@
 - JetBrains Marketplace: 6 published plugins with 61,800+ cumulative downloads (https://plugins.jetbrains.com/vendor/5cabccf2-2c7c-4ea4-86e7-afdd99659b7e).
 - Preprint (10.5281/zenodo.24734909): Mental-Health Narrative Integrity vs. Over-Refusal in Large Language Models: Empirical Observations and a Zero-Disk-Persistence Local Architecture (https://doi.org/10.5281/zenodo.24734909)
 - Preprint (10.5281/zenodo.24734929): Anti-Sycophancy Psychometric Auditing for LLM-Assisted Self-Analysis: Eliminating "Measurement Flattery" in Qualitative Profiling (https://doi.org/10.5281/zenodo.24734929)
+- Preprint (10.5281/zenodo.24867238): Quantitative Fieldwork Methodology and Spatial Sampling Audit for Global Fine-Dining Assessment (Technical Companion Report) (https://doi.org/10.5281/zenodo.24867238)
+- Preprint (10.5281/zenodo.24867246): Acoustic Metrics, Pitch-Gate Screening, and Loudness-Normalized Mastering for Non-Magnetic AI Vocal Production (Technical Companion Report) (https://doi.org/10.5281/zenodo.24867246)
+- Preprint (10.5281/zenodo.24867250): Zero-Disk Personal Memory Protocol: SAFE-MCP Threat Matrix, Progressive JSON-RPC Disclosure, and CJK FTS5 Recall Boundaries (Technical Companion Report) (https://doi.org/10.5281/zenodo.24867250)
 
 ## Open Source Projects
 - EnFloatingView (https://github.com/leotyndale/EnFloatingView): Permission-free in-app floating view for Android (1.2k+ stars, Compose-ready)
