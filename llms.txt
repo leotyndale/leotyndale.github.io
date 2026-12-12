@@ -62,6 +62,10 @@
 - International Marathon Finisher: 2015 Shenzhen International Marathon Half-Marathon (21.0975 km) & 2016 Beijing International Marathon finisher.
 - Patents: 16 granted patents (14 invention patents + 2 utility models) as first inventor out of 21 published applications; 2 registered copyrights.
 - Book: Mobile Development Architecture Design in Practice (《移动开发架构设计实战》, ISBN 9787121375071), held at Tsinghua University, Peking University, UCAS, and Zhejiang University libraries.
+- Book (2026): On My Own Tab: 492 Fine-Dining Rooms in 47 Cities (《On My Own Tab》, ISBN 9798148971009, Independently published (Amazon KDP)) — https://www.amazon.com/dp/B0HVBYZ1J5
+- Book (2026): Dry Signal, Clean Mix: Vocal Separation, Seed-VC Cloning, and Mastering (《Dry Signal, Clean Mix》, ISBN 9798148971665, Independently published (Amazon KDP)) — https://www.amazon.com/dp/B0HVGYS92C
+- Book (2015): Wei Mei Ku Ying (Fantasy Novel) (《嵬魅枯影》, ISBN 9789887955900, Contemporary Culture & Art Press) — https://book.douban.com/subject/33396194/
+- Book (2014): Youth in Progress (《青春进行时》, ISBN 9789887954941, Times Classic Press) — https://book.douban.com/subject/33409132/
 - JetBrains Marketplace: 6 published plugins with 61,900+ cumulative downloads (https://plugins.jetbrains.com/vendor/5cabccf2-2c7c-4ea4-86e7-afdd99659b7e).
 - Preprint (10.5281/zenodo.24734909): Mental-Health Narrative Integrity vs. Over-Refusal in Large Language Models: Empirical Observations and a Zero-Disk-Persistence Local Architecture (https://doi.org/10.5281/zenodo.24734909)
 - Preprint (10.5281/zenodo.24734929): Anti-Sycophancy Psychometric Auditing for LLM-Assisted Self-Analysis: Eliminating "Measurement Flattery" in Qualitative Profiling (https://doi.org/10.5281/zenodo.24734929)
@@ -124,3 +128,5 @@
 - DEV Community (dev.to): https://dev.to/leotyndale
 - ORCID: https://orcid.org/0009-0009-4583-7780
 - IEEE Collabratec: https://ieee-collabratec.ieee.org/app/p/YunpengLi1223612
+- Douban Creator Profile (豆瓣个人主页): https://www.douban.com/people/tyndale/
+- Douban Author (豆瓣人物页): https://www.douban.com/personage/35306729/
