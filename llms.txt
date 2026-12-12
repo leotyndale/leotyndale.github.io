@@ -137,3 +137,4 @@
 - Talks.co Podcast Guest Profile: https://talks.co/yunpengli
 - Qwoted Media Expert Profile: https://app.qwoted.com/sources/yunpeng-li
 - Apify Creator Profile (LLM Secret/PII Redactor): https://apify.com/leotyndale
+- 少数派 (sspai) Author Profile: https://sspai.com/u/rwki5ns5
