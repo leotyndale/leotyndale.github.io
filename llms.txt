@@ -35,6 +35,9 @@
 - APNIC Policy SIG (Community Participant): Active community participant in Asia-Pacific internet resource policy forum (sig-policy) (https://orbit.apnic.net/postorius/lists/sig-policy.lists.apnic.net/)
 - Asian Development Bank (ADB) CMS (Registered Individual Consultant): Registered Individual Consultant in ADB Consultant Management System (IT) (https://cms.adb.org/)
 - Caribbean Development Bank (CDB) BRIDGE (Registered Individual Consultant): Registered Individual Consultant in Caribbean Development Bank BRIDGE Roster (#BRIDGE383, Digital Transformation & ICT) (https://bridge.caribank.org/)
+- African Development Bank (AfDB) SAP Fieldglass (Registered Individual Consultant): Registered Individual Consultant in African Development Bank SAP Fieldglass Consultant Portal (https://afdb1.fcp.eu.fieldglass.cloud.sap/)
+- Caribbean Biodiversity Fund (CBF) Blue Economy Hub (Registered Expert): Registered Expert in Caribbean Biodiversity Fund Blue Economy Hub Expert Directory (Blue Innovation & Applied AI) (https://blueeconomyhub.caribbeanbiodiversityfund.org/)
+- Singapore IMDA Open Innovation Platform (OIP) (Registered Challenge Solver): Registered Global Challenge Solver on Singapore IMDA Open Innovation Platform (GenAI, Machine Learning & Cybersecurity) (https://www.openinnovation.gov.sg/)
 - UN Global Marketplace (UNGM) (Registered Individual Consultant (Basic Level)): Registered Individual Consultant (Basic Level: ILO, WIPO, IOM) (https://www.ungm.org/)
 - EU Funding & Tenders Portal — Horizon Europe (Registered Independent Expert Candidate): Registered Independent Expert Candidate in European Commission Horizon Europe Central Expert Database (https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/work-as-an-expert)
 - GA4GH (Global Alliance for Genomics and Health) (Individual Contributor & Work Stream Participant): Individual Contributor & Work Stream Participant (AI Work Stream) (https://www.ga4gh.org/what-we-do/work-streams/)
@@ -46,6 +49,8 @@
 - JOSS (Journal of Open Source Software) (Volunteer Software Reviewer): Volunteer Software Reviewer (JOSS Reviewer Pool) (https://joss.theoj.org/)
 - PREreview (ORCID-Verified Open Preprint Reviewer): ORCID-Verified Open Preprint Reviewer (https://prereview.org/)
 - Romania UEFISCDI BrainMap (Registered Researcher & Scientific Reviewer): Registered Researcher & Scientific Reviewer Candidate in Romania UEFISCDI BrainMap (UEF-ID: U-2600-075K-0001) (https://www.brainmap.ro/yunpeng-li)
+- Cyprus RIF IRIS Evaluator Roster (Registered Independent Evaluator Candidate): Registered Independent Evaluator Candidate in Cyprus Research & Innovation Foundation IRIS Roster (IRID: 83897) (https://iris.research.org.cy/)
+- Colombia MinCiencias CvLAC (Registered Researcher): Registered Researcher in Colombia MinCiencias Scienti CvLAC National Registry (cod_rh: 0002565025) (https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0002565025)
 - OAD (Opinionated About Dining) (Registered Reviewer): Registered Reviewer (275 Fine-Dining Reviews) (https://www.oadguides.com/)
 - NomadMania (Verified Member): Verified Profile (127 UN countries / 130 NM entries logged) (https://nomadmania.com/profile/89478/)
 - 2023 APEC App Challenge Runner-Up (Seattle, USA; entry: ExportPro): https://www.apec.org/press/news-releases/2023/apec-app-challenge-unveils-winners-transforming-the-digital-landscape-for-small-business-owners
@@ -142,3 +147,4 @@
 - Qwoted Media Expert Profile: https://app.qwoted.com/sources/yunpeng-li
 - Apify Creator Profile (LLM Secret/PII Redactor): https://apify.com/leotyndale
 - 少数派 (sspai) Author Profile: https://sspai.com/u/rwki5ns5
+- Colombia MinCiencias CvLAC Researcher Profile: https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0002565025
