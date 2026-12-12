@@ -12,26 +12,34 @@
 - AAAS (American Association for the Advancement of Science) (Member (Section T)): Member (Section T: Information, Computing & Communication) (https://www.aaas.org/)
 - American Physical Society (APS) (Student Member): Student Member (https://www.aps.org/)
 - American Statistical Association (ASA) (Member): Member (Developing Country Resident, Active through 2027-12-31) (https://www.amstat.org/)
+- The Linnean Society of London (Student Associate): Student Associate (Approved Dec 2026) (https://www.linnean.org/)
+- ISACA (Student Member): Student Member (China Hong Kong Chapter) (https://www.isaca.org/)
 - ORSC (Operations Research Society of China) (Member): Member (https://www.orsc.org.cn/)
-- CSF (China Simulation Federation) (Ordinary Member): Ordinary Member (#E549918226M, Active Dec 2026 – Dec 2027) (http://www.csf-sim.org.cn/)
-- CACR (Chinese Association for Cryptologic Research) (Student Member): Student Member (Approved Dec 2026) (https://www.cacrnet.org.cn/)
+- CSF (China Simulation Federation) (Ordinary Member): Ordinary Member (Active Dec 2026 – Dec 2027) (http://www.csf-sim.org.cn/)
+- CAA (Chinese Association of Automation) (Student Member): Student Member (Approved Dec 2026) (https://www.caa.org.cn/)
 - CSIG (China Society of Image and Graphics) (Ordinary Member): Ordinary Member (Approved Dec 2026) (https://www.csig.org.cn/)
 - CAAI (Chinese Association for Artificial Intelligence) (Student Member): Student Member (4 technical committees incl. AI Ethics & Governance, AI & Safety) (https://www.caai.cn/)
-- CIPS (Chinese Information Processing Society of China) (Student Member): Student Member (#B22S85645, Active Dec 2026 – Dec 2027) (https://www.cipsc.org.cn/)
-- Audio Engineering Society (AES) (Student Member): Student Member (#2054801, Active Dec 2026 – Dec 2027) (https://www.aes.org/)
+- CIPS (Chinese Information Processing Society of China) (Student Member): Student Member (Active Dec 2026 – Dec 2027) (https://www.cipsc.org.cn/)
+- Audio Engineering Society (AES) (Student Member): Student Member (Active Dec 2026 – Dec 2027) (https://www.aes.org/)
 - Python Software Foundation (PSF) (Basic Member): Basic Member (https://www.python.org/psf/)
-- Coalition for Secure AI (CoSAI · OASIS) (WS3 & WS4 Participant): OASIS Individual CLA · WS3 (AI Security Risk Governance) & WS4 (Agentic Systems) (https://www.coalitionforsecureai.org/)
+- Coalition for Secure AI (CoSAI · OASIS) (WS3 & WS4 Participant): OASIS Individual CLA · WS3 (AI Security Risk Governance) & WS4 (Agentic Systems); RFC #400/#401 suggestions adopted by authors & #405 Ed25519 recompute audit accepted with Pattern 2 PR co-author invitation (https://www.coalitionforsecureai.org/)
+- Content Authenticity Initiative (CAI) (Member): Approved Member (Public Member Directory, Dec 2026) (https://contentauthenticity.org/)
+- OpenID Foundation (Individual Contributor (11 WGs)): Signed Individual Contributor Agreement; active across 11 OpenID Working Groups (AAuth, AuthZEN, FAPI, DCP, eKYC-IDA, IPSIE, RISC, etc.) (https://openid.net/)
+- MLCommons (Individual Contributor (ICLA v2 · 11 WGs)): Signed ICLA v2.0.0; participant across 11 Working Groups (AI Risk & Reliability, Agentic Security, AI Privacy, Medical, MLPerf Tiny, Science, etc.) (https://mlcommons.org/)
+- OHDSI (Observational Health Data Sciences and Informatics) (Community Collaborator & Workgroup Participant): Community Collaborator across 4 workgroups (Psychiatry, NLP, Common Data Model, Generative AI & Analytics in Healthcare) (https://www.ohdsi.org/)
 - Cloud Security Alliance (CSA) (Research WG Volunteer Contributor & Open Peer Reviewer): Research WG Volunteer Contributor & Open Peer Reviewer (AI Safety & AARM WGs; 5 peer-review comments submitted on Cyber Defender Models v0.4, 2026-12-05) (https://cloudsecurityalliance.org/research/working-groups/ai-safety)
 - OpenSSF (Linux Foundation) (Working Group Contributor): Working Group Contributor (AI/ML Security WG & SAFE-MCP SIG) (https://openssf.org/groups/ai-ml-security/)
-- W3C WebML CG & IETF QUIC (Participant): W3C Web Machine Learning Community Group & IETF (quic, masque, cfrg, tls, httpbis) (https://www.w3.org/community/webmachinelearning/)
+- W3C WebML CG & IETF (Participant & Contributor): W3C WebML CG (Dec 2026 minutes welcome & Built-in AI Evals review) & IETF (8 confirmed draft author adoptions across OAuth/HTTPBIS/SCITT/QUIC; clean-room independent implementer for IETF RATS draft-elekula-rats-ai-model-admission-00) (https://www.w3.org/community/webmachinelearning/)
 - WHO-ITU-WIPO Global Initiative on AI for Health (GI-AI4H) (Participant): Approved participant across 4 working groups: fgai4h, fgeai, fgai4htgpsy (Psychiatry), and fgai4htgtm (Traditional Medicine) (https://www.itu.int/en/ITU-T/focusgroups/ai4h/)
 - ITU-T Focus Group (FG-TIDA) (Participant): Approved participant across all 4 working groups (fgtida, fgtidawg0, fgtidawg1, fgtidawg2) (https://www.itu.int/en/ITU-T/focusgroups/)
 - APNIC Policy SIG (Community Participant): Active community participant in Asia-Pacific internet resource policy forum (sig-policy) (https://orbit.apnic.net/postorius/lists/sig-policy.lists.apnic.net/)
 - Asian Development Bank (ADB) CMS (Registered Individual Consultant): Registered Individual Consultant in ADB Consultant Management System (IT) (https://cms.adb.org/)
+- UN Global Marketplace (UNGM) (Registered Individual Consultant (Basic Level)): Registered Individual Consultant (Basic Level: ILO, WIPO, IOM) (https://www.ungm.org/)
+- EU Funding & Tenders Portal — Horizon Europe (Registered Independent Expert Candidate): Registered Independent Expert Candidate in European Commission Horizon Europe Central Expert Database (https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/work-as-an-expert)
 - GA4GH (Global Alliance for Genomics and Health) (Individual Contributor & Work Stream Participant): Individual Contributor & Work Stream Participant (AI Work Stream) (https://www.ga4gh.org/what-we-do/work-streams/)
 - Internet Society (ISOC) (Global Individual Member): Global Individual Member (Cybersecurity SIG) (https://www.internetsociety.org/)
-- Research Data Alliance (RDA) & INGSA (Member): RDA Individual Member (3 AI working groups) & INGSA Member (https://www.rd-alliance.org/)
-- JMIR Publications Peer Reviewer (Peer Reviewer): ORCID-linked Peer Reviewer (first review ms#115313 submitted) (https://www.jmir.org/)
+- Research Data Alliance (RDA) & INGSA (Member): RDA Individual Member (3 AI working groups; 2026 TAB governance election participant) & INGSA Member (https://www.rd-alliance.org/)
+- JMIR Publications Peer Reviewer (Peer Reviewer): ORCID-linked Peer Reviewer (first review ms#115313 submitted; active reviewer for JMIR AI, IF 6.1) (https://www.jmir.org/)
 - PeerJ & PeerJ Computer Science (Volunteer Reviewer Pool): Volunteer Reviewer Pool (Reviewer Match Pool, ORCID 0009-0009-4583-7780 linked) (https://peerj.com/reviewer-match)
 - JOSS (Journal of Open Source Software) (Volunteer Software Reviewer): Volunteer Software Reviewer (JOSS Reviewer Pool) (https://joss.theoj.org/)
 - PREreview (ORCID-Verified Open Preprint Reviewer): ORCID-Verified Open Preprint Reviewer (https://prereview.org/)
@@ -54,7 +62,7 @@
 - International Marathon Finisher: 2015 Shenzhen International Marathon Half-Marathon (21.0975 km) & 2016 Beijing International Marathon finisher.
 - Patents: 16 granted patents (14 invention patents + 2 utility models) as first inventor out of 21 published applications; 2 registered copyrights.
 - Book: Mobile Development Architecture Design in Practice (《移动开发架构设计实战》, ISBN 9787121375071), held at Tsinghua University, Peking University, UCAS, and Zhejiang University libraries.
-- JetBrains Marketplace: 6 published plugins with 61,800+ cumulative downloads (https://plugins.jetbrains.com/vendor/5cabccf2-2c7c-4ea4-86e7-afdd99659b7e).
+- JetBrains Marketplace: 6 published plugins with 61,900+ cumulative downloads (https://plugins.jetbrains.com/vendor/5cabccf2-2c7c-4ea4-86e7-afdd99659b7e).
 - Preprint (10.5281/zenodo.24734909): Mental-Health Narrative Integrity vs. Over-Refusal in Large Language Models: Empirical Observations and a Zero-Disk-Persistence Local Architecture (https://doi.org/10.5281/zenodo.24734909)
 - Preprint (10.5281/zenodo.24734929): Anti-Sycophancy Psychometric Auditing for LLM-Assisted Self-Analysis: Eliminating "Measurement Flattery" in Qualitative Profiling (https://doi.org/10.5281/zenodo.24734929)
 - Preprint (10.5281/zenodo.24867238): Quantitative Fieldwork Methodology and Spatial Sampling Audit for Global Fine-Dining Assessment (Technical Companion Report) (https://doi.org/10.5281/zenodo.24867238)
@@ -92,6 +100,11 @@
   - MXR-002: TRANSIT & RESPITE (过境与喘息) — 6-track lossless SQ studio album
   - MXR-003: CHRONICLE OF THE DRAGON SPINE (龙脊志) — 6-track lossless SQ Chinese-style R&B / electronic studio album
 
+## Production Kits & Advisory
+- Local-First AI Coding Privacy & Sanitization Kit (Production Kit · $19 / ¥69): Lock-free SQLite hot-backup scripts across 6 IDEs, 40+ deterministic secret/PII redaction rules, and an OpenSSF SAFE-MCP audit checklist. (https://tools.imuxuan.com/chat-memory/?utm_source=me&utm_medium=profile&utm_campaign=mcp-kit)
+- Android & Cross-Platform Architecture Triage Kit (Engineering Pack · $29 / ¥79): Includes APK/AAB bloat auditor, responsive dimens/Compose generator, Perfetto jank/ANR playbooks, and on-device AI quantization matrix. (https://tools.imuxuan.com/kits/android-architecture/?utm_source=me&utm_medium=profile&utm_campaign=android-kit)
+- GDE Async Architecture & Performance Audit (Async Audit · $199 / ¥999 · 48h): 48-hour written diagnostic report from redacted metrics and traces. Strict non-compete boundary: no mobility, ride-hailing, or fintech engagements. (https://tools.imuxuan.com/kits/?utm_source=me&utm_medium=profile&utm_campaign=advisory)
+
 ## Official Profiles
 - Website: https://me.imuxuan.com/
 - Google Scholar: https://scholar.google.com/citations?user=8HkGFOYAAAAJ
@@ -101,7 +114,7 @@
 - NomadMania: https://nomadmania.com/profile/89478/
 - imuxuan.com (Est. 2009): https://imuxuan.com/
 - ForDeer Tech Blog: https://blog.imuxuan.com/
-- Imuxuan DevTools (35 utilities): https://tools.imuxuan.com/
+- Imuxuan DevTools (141 client-side tools & AI pages): https://tools.imuxuan.com/
 - GitHub: https://github.com/leotyndale
 - LinkedIn: https://www.linkedin.com/in/yunpeng-li-929b83b2/
 - Google Developer Profile: https://developers.google.com/profile/u/fly
