@@ -111,6 +111,7 @@
 
 ## Official Profiles
 - Website: https://me.imuxuan.com/
+- Official Press Kit & Media Room: https://me.imuxuan.com/press/
 - Google Scholar: https://scholar.google.com/citations?user=8HkGFOYAAAAJ
 - OpenAlex: https://openalex.org/authors/A5165860519
 - Wikidata (Person): https://www.wikidata.org/wiki/Q142387674
