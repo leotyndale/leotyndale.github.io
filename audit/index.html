@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Async Mobile &amp; On-Device AI Architecture Audit · Yunpeng Li (李云鹏)</title>
+  <meta name="description" content="Independent B2B async architecture, performance, and on-device AI audit by Yunpeng Li (Android GDE, 16 granted patents, IETF/CoSAI contributor). 72-hour written deliverable with strict non-compete isolation." />
+  <link rel="canonical" href="https://me.imuxuan.com/audit/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Async Mobile &amp; On-Device AI Architecture Audit · Yunpeng Li" />
+  <meta property="og:description" content="72-hour written diagnostic audit for engineering teams shipping Android, KMP/Flutter, on-device LLM inference, or secure local-first AI developer tooling." />
+  <meta property="og:url" content="https://me.imuxuan.com/audit/" />
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/13491298?v=4" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #1e3a8a;
+      --accent-soft: #eff6ff;
+      --ok: #047857;
+      --ok-soft: #ecfdf5;
+      --warn: #b45309;
+      --warn-soft: #fffbeb;
+      --shadow: 0 1px 2px rgba(15, 23, 42, .05), 0 8px 24px rgba(15, 23, 42, .04);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --border: #1f2937;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --accent: #60a5fa;
+        --accent-soft: rgba(59, 130, 246, .14);
+        --ok: #34d399;
+        --ok-soft: rgba(16, 185, 129, .14);
+        --warn: #fbbf24;
+        --warn-soft: rgba(245, 158, 11, .14);
+        --shadow: none;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 15px/1.65 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "PingFang SC", "Hiragino Sans GB", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    [data-lang="zh"] .lang-en { display: none; }
+    [data-lang="en"] .lang-zh { display: none; }
+    .num { font-variant-numeric: tabular-nums; }
+    .wrap { max-width: 1000px; margin: 0 auto; padding: 28px 20px 72px; }
+
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center; gap: 12px;
+      margin-bottom: 18px;
+    }
+    .back-link {
+      display: inline-flex; align-items: center; gap: 6px;
+      color: var(--muted); text-decoration: none; font-size: 13.5px; font-weight: 600;
+    }
+    .back-link:hover { color: var(--accent); }
+    .lang-btn {
+      padding: 7px 14px; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--surface); color: var(--text); cursor: pointer; font-weight: 600; font-size: 13px;
+    }
+    .lang-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+    .hero {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 20px;
+      padding: 28px; box-shadow: var(--shadow); margin-bottom: 24px;
+    }
+    .kicker {
+      display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .04em;
+      text-transform: uppercase; color: var(--accent); background: var(--accent-soft);
+      padding: 4px 10px; border-radius: 999px; margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 10px; font-size: 27px; letter-spacing: -.02em; line-height: 1.25; }
+    .lead { margin: 0 0 16px; color: var(--muted); font-size: 15px; max-width: 820px; }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pill {
+      display: inline-flex; align-items: center; padding: 4px 11px; border-radius: 999px;
+      border: 1px solid var(--border); background: var(--bg); color: var(--text);
+      font-size: 12.5px; font-weight: 600;
+    }
+
+    section { margin-top: 28px; }
+    h2 {
+      margin: 0 0 14px; font-size: 18px; letter-spacing: -.01em;
+      display: flex; align-items: center; gap: 8px;
+    }
+    h3 { margin: 0 0 6px; font-size: 16px; letter-spacing: -.01em; }
+
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+      padding: 22px; box-shadow: var(--shadow); display: flex; flex-direction: column;
+    }
+    .card.featured {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 1px var(--accent), var(--shadow);
+    }
+    .tier-badge {
+      display: inline-block; align-self: flex-start; font-size: 11.5px; font-weight: 700;
+      padding: 3px 9px; border-radius: 999px; margin-bottom: 10px;
+      background: var(--bg); color: var(--muted); border: 1px solid var(--border);
+    }
+    .card.featured .tier-badge {
+      background: var(--accent-soft); color: var(--accent); border-color: transparent;
+    }
+    .price-row { display: flex; align-items: baseline; gap: 8px; margin: 4px 0 8px; }
+    .price { font-size: 28px; font-weight: 800; letter-spacing: -.03em; line-height: 1.15; }
+    .price-alt { font-size: 13px; color: var(--muted); font-weight: 600; }
+    .tier-desc { margin: 0 0 14px; color: var(--muted); font-size: 13.5px; min-height: 68px; }
+    .feat-list { margin: 0 0 18px; padding-left: 18px; color: var(--text); font-size: 13.5px; flex: 1; }
+    .feat-list li { margin-bottom: 6px; }
+    .btn {
+      display: inline-flex; justify-content: center; align-items: center; gap: 6px;
+      padding: 10px 16px; border-radius: 10px; border: 1px solid var(--border);
+      background: var(--bg); color: var(--text); font-weight: 600; font-size: 13.5px;
+      text-decoration: none; cursor: pointer; transition: border-color .15s, background .15s;
+    }
+    .btn:hover { border-color: var(--accent); color: var(--accent); }
+    .btn.primary {
+      background: #1e40af; border-color: #1e40af; color: #ffffff;
+    }
+    .btn.primary:hover { background: #1d4ed8; border-color: #1d4ed8; color: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      .btn.primary { background: #2563eb; border-color: #3b82f6; color: #ffffff; }
+      .btn.primary:hover { background: #3b82f6; border-color: #60a5fa; color: #ffffff; }
+    }
+
+    .notice {
+      padding: 14px 16px; border-radius: 12px; font-size: 13.5px; margin-top: 12px;
+      background: var(--warn-soft); color: var(--warn); border: 1px solid rgba(180, 83, 9, .22);
+    }
+    .notice.ok {
+      background: var(--ok-soft); color: var(--ok); border-color: rgba(4, 120, 87, .22);
+    }
+
+    .form-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 10px; }
+    .field { display: flex; flex-direction: column; gap: 6px; }
+    .field.full { grid-column: 1 / -1; }
+    label.f-label { font-size: 13px; font-weight: 600; color: var(--text); }
+    input[type="text"], select, textarea {
+      width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border);
+      background: var(--bg); color: var(--text); font: inherit; font-size: 14px;
+    }
+    input[type="text"]:focus, select:focus, textarea:focus {
+      outline: none; border-color: var(--accent);
+    }
+    .checks { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    .chk {
+      display: flex; align-items: flex-start; gap: 8px; padding: 9px 11px;
+      border-radius: 10px; border: 1px solid var(--border); background: var(--bg);
+      font-size: 13px; cursor: pointer;
+    }
+    .chk input { margin-top: 3px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; align-items: center; }
+    .status-msg { font-size: 13px; color: var(--ok); font-weight: 600; min-height: 20px; }
+    pre.preview {
+      margin: 14px 0 0; padding: 14px; border-radius: 12px; background: var(--bg);
+      border: 1px solid var(--border); font-size: 12.5px; line-height: 1.55;
+      white-space: pre-wrap; word-break: break-word; color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    footer {
+      margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--border);
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+      font-size: 13px; color: var(--muted);
+    }
+    footer a { color: var(--muted); text-decoration: none; }
+    footer a:hover { color: var(--accent); }
+
+    @media (max-width: 820px) {
+      .grid-3, .grid-2, .form-grid, .checks { grid-template-columns: 1fr; }
+      .tier-desc { min-height: auto; }
+      h1 { font-size: 22px; }
+      .hero, .card { padding: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <nav class="topbar" aria-label="Top navigation">
+      <a class="back-link" href="../">
+        <span class="lang-zh">← 返回个人主页（me.imuxuan.com）</span>
+        <span class="lang-en">← Back to Profile (me.imuxuan.com)</span>
+      </a>
+      <button id="langToggle" class="lang-btn" type="button">
+        <span class="lang-zh">English</span>
+        <span class="lang-en">中文</span>
+      </button>
+    </nav>
+
+    <header class="hero">
+      <span class="kicker">
+        <span class="lang-zh">独立 B2B 异步技术顾问 · 严格非竞业隔离</span>
+        <span class="lang-en">Independent B2B Async Advisory · Strict Non-Compete</span>
+      </span>
+      <h1>
+        <span class="lang-zh">移动端、跨端性能与端侧 AI 异步架构审计</span>
+        <span class="lang-en">Async Mobile, Cross-Platform &amp; On-Device AI Architecture Audit</span>
+      </h1>
+      <p class="lead">
+        <span class="lang-zh">面向出海 App、AI 硬件与独立软件研发团队。不靠冗长会议，基于脱敏 Trace、包体与依赖拓扑，在 72 小时内交付可落地的书面架构止损与性能优化决策报告。</span>
+        <span class="lang-en">Built for mobile, AI-hardware, and developer-tool engineering teams. Zero meeting bloat: submit sanitized traces and module graphs, and receive an actionable written decision report within 72 hours.</span>
+      </p>
+      <div class="pills">
+        <span class="pill">Android GDE</span>
+        <span class="pill"><span class="lang-zh">10+ 年一线大厂端架构</span><span class="lang-en">10+ Yrs Staff Architecture</span></span>
+        <span class="pill"><span class="lang-zh">16 项授权发明专利</span><span class="lang-en">16 Granted Patents</span></span>
+        <span class="pill">IETF · OASIS CoSAI · OpenSSF</span>
+        <span class="pill"><span class="lang-zh">100% 异步书面交付</span><span class="lang-en">100% Async Written Delivery</span></span>
+      </div>
+    </header>
+
+    <section aria-labelledby="pricing-h">
+      <h2 id="pricing-h">
+        <span class="lang-zh">服务档位与透明报价</span>
+        <span class="lang-en">Engagement Tiers &amp; Transparent Pricing</span>
+      </h2>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tier-badge"><span class="lang-zh">单次深度体检</span><span class="lang-en">Single Deep Audit</span></span>
+          <h3><span class="lang-zh">深度架构与端侧 AI 审计</span><span class="lang-en">Deep Architecture &amp; AI Audit</span></h3>
+          <div class="price-row num">
+            <span class="price">$999</span>
+            <span class="price-alt">/ ¥6,999</span>
+          </div>
+          <p class="tier-desc">
+            <span class="lang-zh">快速定位启动卡顿、包体膨胀、端侧模型 OOM 或 KMP/Flutter 选型瓶颈。</span>
+            <span class="lang-en">Pinpoint startup bottlenecks, APK bloat, on-device LLM OOM kills, or KMP/Flutter trade-offs.</span>
+          </p>
+          <ul class="feat-list">
+            <li><span class="lang-zh">72 小时内交付完整 Markdown + PDF 诊断报告</span><span class="lang-en">Written Markdown + PDF report delivered within 72h</span></li>
+            <li><span class="lang-zh">Perfetto Trace、Gradle 构建与依赖拓扑精读</span><span class="lang-en">Perfetto trace, build profile &amp; dependency triage</span></li>
+            <li><span class="lang-zh">P0 本周速赢清单 + P1 演进路线 + 伪优化止损表</span><span class="lang-en">P0 quick wins, P1 roadmap &amp; Stop-Doing list</span></li>
+            <li><span class="lang-zh">附赠 7 天内 1 次异步邮件追问答疑</span><span class="lang-en">1 async follow-up Q&amp;A round within 7 days</span></li>
+          </ul>
+          <a class="btn" href="#intake" data-pick-tier="tier1">
+            <span class="lang-zh">预约此档位（免前置定金）</span>
+            <span class="lang-en">Request Tier 1 Clearance</span>
+          </a>
+        </article>
+
+        <article class="card featured">
+          <span class="tier-badge"><span class="lang-zh">研发团队首选</span><span class="lang-en">Recommended for Teams</span></span>
+          <h3><span class="lang-zh">全栈诊断 + AI 安全合规陪跑</span><span class="lang-en">Full Audit + 14-Day Sign-Off</span></h3>
+          <div class="price-row num">
+            <span class="price">$1,499</span>
+            <span class="price-alt">/ ¥9,999</span>
+          </div>
+          <p class="tier-desc">
+            <span class="lang-zh">覆盖端架构、端侧推理内存调度与 AI Coding 团队隐私脱敏门控，并跟进落地验收。</span>
+            <span class="lang-en">Full client/on-device AI review plus SAFE-MCP coding-agent privacy audit and 14-day async sign-off.</span>
+          </p>
+          <ul class="feat-list">
+            <li><span class="lang-zh">包含 $999 档位全部诊断与交付报告</span><span class="lang-en">Everything in the $999 Deep Audit</span></li>
+            <li><span class="lang-zh">OpenSSF SAFE-MCP 研发工具链防泄密核查</span><span class="lang-en">OpenSSF SAFE-MCP developer workflow privacy audit</span></li>
+            <li><span class="lang-zh">端侧模型量化、内存隔离与回退策略评审</span><span class="lang-en">On-device quantization &amp; LMKD isolation review</span></li>
+            <li><span class="lang-zh">14 天异步 PR 方案点评与整改复测验收</span><span class="lang-en">14 days of async design review &amp; post-fix verification</span></li>
+          </ul>
+          <a class="btn primary" href="#intake" data-pick-tier="tier2">
+            <span class="lang-zh">预约团队首选档位</span>
+            <span class="lang-en">Request Tier 2 Clearance</span>
+          </a>
+        </article>
+
+        <article class="card">
+          <span class="tier-badge"><span class="lang-zh">长期席位 · 限 2 席</span><span class="lang-en">Max 2 Teams</span></span>
+          <h3><span class="lang-zh">异步 Fractional 架构顾问</span><span class="lang-en">Fractional Async Architect</span></h3>
+          <div class="price-row num">
+            <span class="price">$2,000</span>
+            <span class="price-alt">/ mo</span>
+          </div>
+          <p class="tier-desc">
+            <span class="lang-zh">为成长期出海团队或早期 AI 硬件/工具团队提供按月异步架构把关（可选微股权组合）。</span>
+            <span class="lang-en">Ongoing async architecture &amp; AI infra oversight for non-compete product teams (advisory equity optional).</span>
+          </p>
+          <ul class="feat-list">
+            <li><span class="lang-zh">每月 2 次核心 RFC / 架构设计异步评审</span><span class="lang-en">2 monthly async RFC / architecture design reviews</span></li>
+            <li><span class="lang-zh">版本发布前性能回归与包体门禁抽查</span><span class="lang-en">Pre-release performance &amp; package bloat gate checks</span></li>
+            <li><span class="lang-zh">关键技术选型、招聘面试题库与技术背调建议</span><span class="lang-en">Stack decisions &amp; senior hiring calibration</span></li>
+            <li><span class="lang-zh">纯书面异步协作，按月续订，随时可停</span><span class="lang-en">Pure async cadence, month-to-month, cancel anytime</span></li>
+          </ul>
+          <a class="btn" href="#intake" data-pick-tier="tier3">
+            <span class="lang-zh">申请顾问席位评估</span>
+            <span class="lang-en">Inquire About Retainer</span>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="scope-h">
+      <h2 id="scope-h">
+        <span class="lang-zh">核心审计边界与交付保障</span>
+        <span class="lang-en">Audit Scope &amp; Strict Compliance Firewall</span>
+      </h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3><span class="lang-zh">最擅长解决的 5 类高价值痛点</span><span class="lang-en">5 High-Leverage Problems We Solve</span></h3>
+          <ul class="feat-list" style="margin-bottom:0;">
+            <li><strong><span class="lang-zh">冷启动与首屏渲染</span><span class="lang-en">Cold Startup &amp; Jank</span></strong><span class="lang-zh">：基于 Perfetto 精准定位主线程阻塞、同步 IO、Binder IPC 与 Compose/Flutter 过度重组。</span><span class="lang-en">: Trace-level triage of main-thread stalls, sync IO, Binder IPC, and Compose/Flutter frame drops.</span></li>
+            <li><strong><span class="lang-zh">端侧 AI 推理落地</span><span class="lang-en">On-Device AI Inference</span></strong><span class="lang-zh">：解决移动端部署小模型/视觉模型时的峰值内存 OOM、发热降频与端云协同延迟问题。</span><span class="lang-en">: Mitigate LMKD OOM kills, thermal throttling, and hybrid edge-cloud latency budgets.</span></li>
+            <li><strong><span class="lang-zh">包体治理与构建提速</span><span class="lang-en">APK/AAB Bloat &amp; Build Speed</span></strong><span class="lang-zh">：削减冗余 ABI、重复三方库与未压缩资产，缩短 CI 打包耗时。</span><span class="lang-en">: Cut duplicate dependencies, bloated native ABIs, and slow Gradle build pipelines.</span></li>
+            <li><strong><span class="lang-zh">跨端技术栈 CTO 级决策</span><span class="lang-en">Cross-Platform Stack Trade-Offs</span></strong><span class="lang-zh">：Native vs KMP vs Flutter vs RN 的真实工程成本与长期维护风险评估。</span><span class="lang-en">: Unbiased Native vs. KMP vs. Flutter vs. RN ROI evaluation before costly rewrites.</span></li>
+            <li><strong><span class="lang-zh">本地优先 AI 研发隐私合规</span><span class="lang-en">Local-First AI Coding Privacy</span></strong><span class="lang-zh">：针对团队使用 Cursor/MCP 等工具落地确定性密钥与 PII 脱敏审计方案。</span><span class="lang-en">: Deterministic secret/PII sanitization and zero-disk audit controls for MCP &amp; AI IDEs.</span></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3><span class="lang-zh">铁律：非竞业、零敏感与收款流程</span><span class="lang-en">Firewall: Non-Compete, Zero-PII &amp; Billing</span></h3>
+          <ul class="feat-list" style="margin-bottom:8px;">
+            <li><strong><span class="lang-zh">严格非竞业红线</span><span class="lang-en">Strict Non-Compete</span></strong><span class="lang-zh">：绝不承接出行、网约车、顺风车、共享单车、导航调度及金融科技/信贷风控领域项目。</span><span class="lang-en">: Zero engagements in mobility, ride-hailing, navigation/dispatch, or fintech/lending domains.</span></li>
+            <li><strong><span class="lang-zh">仅收脱敏指标与公开仓</span><span class="lang-en">Sanitized Inputs Only</span></strong><span class="lang-zh">：严禁发送未脱敏用户 PII、生产密钥或专有源码；仅审阅脱敏 Trace、构建摘要与依赖清单。</span><span class="lang-en">: Never send production secrets or user PII; review runs on sanitized traces, build profiles, and dependency lists.</span></li>
+            <li><strong><span class="lang-zh">非外包开发声明</span><span class="lang-en">Advisory Only</span></strong><span class="lang-zh">：纯架构诊断、止损与代码评审，不承接驻场或业务功能代码外包。</span><span class="lang-en">: Diagnostic and architecture review only; no staff augmentation or feature outsourcing.</span></li>
+          </ul>
+          <div class="notice ok">
+            <span class="lang-zh"><strong>先核验、后付款（零风险）：</strong>提交下方脱敏需求后 12 小时内确认非竞业与档期；确认可承接后开具 <strong>PayPal 账单 / Creem / 跨境电汇</strong> 付款链接，付款后 72 小时内交付。</span>
+            <span class="lang-en"><strong>Clearance First, Payment Second:</strong> Non-compete and scope clearance within 12 hours of intake. Upon approval, a secure <strong>PayPal Invoice / Creem / Wire</strong> checkout link is issued; delivery completes within 72 hours of payment.</span>
+          </div>
+          <p style="margin:12px 0 0; font-size:13px; color:var(--muted);">
+            <span class="lang-zh">想先用免费工具自测？可先看开源项目 <a href="https://github.com/leotyndale/chat-memory-mcp" target="_blank" rel="noopener" style="color:var(--accent);">chat-memory-mcp</a> 与 <a href="https://tools.imuxuan.com/kits/" target="_blank" rel="noopener" style="color:var(--accent);">开发者工具套件</a>。</span>
+            <span class="lang-en">Prefer self-service first? Explore <a href="https://github.com/leotyndale/chat-memory-mcp" target="_blank" rel="noopener" style="color:var(--accent);">chat-memory-mcp</a> and <a href="https://tools.imuxuan.com/kits/" target="_blank" rel="noopener" style="color:var(--accent);">free browser utilities</a>.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="intake" aria-labelledby="intake-h">
+      <h2 id="intake-h">
+        <span class="lang-zh">生成脱敏准入单（12 小时内确认档期并开具收款链接）</span>
+        <span class="lang-en">Generate Sanitized Intake Brief (12h Clearance &amp; Invoice)</span>
+      </h2>
+      <div class="card">
+        <div class="form-grid">
+          <div class="field">
+            <label class="f-label" for="tierSelect">
+              <span class="lang-zh">选择服务档位</span><span class="lang-en">Engagement Tier</span>
+            </label>
+            <select id="tierSelect">
+              <option value="tier1">Tier 1 · Deep Architecture &amp; AI Audit ($999 / ¥6,999)</option>
+              <option value="tier2" selected>Tier 2 · Full Audit + 14-Day Sign-Off ($1,499 / ¥9,999)</option>
+              <option value="tier3">Tier 3 · Fractional Async Architect ($2,000 / mo)</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label class="f-label" for="billingSelect">
+              <span class="lang-zh">偏好结算方式</span><span class="lang-en">Preferred Settlement</span>
+            </label>
+            <select id="billingSelect">
+              <option value="PayPal Invoice (USD)">PayPal Invoice (USD · Instant Card/PayPal)</option>
+              <option value="Creem.io Global Checkout (USD)">Creem.io Global Checkout (USD)</option>
+              <option value="Bank Wire / CNY Settlement">Bank Wire / CNY Settlement</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label class="f-label" for="projectAlias">
+              <span class="lang-zh">项目代号 / 团队简称（脱敏）</span><span class="lang-en">Project Alias / Team Name</span>
+            </label>
+            <input id="projectAlias" type="text" placeholder="e.g. EdgeCam AI App (12 engineers, 500k DAU)" />
+          </div>
+
+          <div class="field">
+            <label class="f-label" for="techStack">
+              <span class="lang-zh">核心技术栈</span><span class="lang-en">Primary Tech Stack</span>
+            </label>
+            <input id="techStack" type="text" placeholder="e.g. Kotlin + Jetpack Compose / KMP / Flutter / llama.cpp" />
+          </div>
+
+          <div class="field full">
+            <span class="f-label">
+              <span class="lang-zh">核心痛点（可多选）</span><span class="lang-en">Primary Bottlenecks (Select all that apply)</span>
+            </span>
+            <div class="checks">
+              <label class="chk"><input type="checkbox" name="pain" value="Cold startup (>1.5s) or blank first frame" checked /> <span><span class="lang-zh">冷启动慢（&gt;1.5s）或首屏白屏</span><span class="lang-en">Cold startup (&gt;1.5s) / blank first frame</span></span></label>
+              <label class="chk"><input type="checkbox" name="pain" value="Scroll jank, Compose/Flutter lag, or ANRs" /> <span><span class="lang-zh">滑动掉帧、渲染卡顿或主线程 ANR</span><span class="lang-en">Scroll jank, frame drops, or ANRs</span></span></label>
+              <label class="chk"><input type="checkbox" name="pain" value="On-device AI OOM (LMKD kills) or thermal throttling" checked /> <span><span class="lang-zh">端侧 AI 内存溢出（LMKD）或发热降频</span><span class="lang-en">On-device AI OOM (LMKD) / throttling</span></span></label>
+              <label class="chk"><input type="checkbox" name="pain" value="APK/AAB bloat (>50MB) or slow CI builds" /> <span><span class="lang-zh">包体膨胀（&gt;50MB）或构建缓慢</span><span class="lang-en">APK/AAB bloat (&gt;50MB) / slow builds</span></span></label>
+              <label class="chk"><input type="checkbox" name="pain" value="Cross-platform architecture decision (KMP vs Flutter vs RN)" /> <span><span class="lang-zh">跨端技术栈选型（KMP / Flutter / RN）</span><span class="lang-en">Cross-platform decision (KMP / Flutter / RN)</span></span></label>
+              <label class="chk"><input type="checkbox" name="pain" value="AI coding privacy & SAFE-MCP sanitization controls" /> <span><span class="lang-zh">AI 编程隐私防泄密与 SAFE-MCP 合规</span><span class="lang-en">AI coding privacy &amp; SAFE-MCP compliance</span></span></label>
+            </div>
+          </div>
+
+          <div class="field full">
+            <label class="f-label" for="contextNote">
+              <span class="lang-zh">脱敏背景补充（可选，勿填密钥或用户隐私）</span><span class="lang-en">Sanitized Context (Optional — zero secrets or PII)</span>
+            </label>
+            <textarea id="contextNote" rows="3" placeholder="e.g. Target KPI, current startup p90, available Perfetto trace or Gradle build scan..."></textarea>
+          </div>
+
+          <div class="field full">
+            <label class="chk" style="background: var(--accent-soft); border-color: transparent;">
+              <input id="nonCompeteCheck" type="checkbox" checked />
+              <span>
+                <span class="lang-zh"><strong>合规确认：</strong>本项目不属于出行、网约车、导航调度或金融科技/信贷领域，且仅提交脱敏后的工程指标。</span>
+                <span class="lang-en"><strong>Compliance Confirmation:</strong> This project is outside mobility, ride-hailing, navigation/dispatch, and fintech/lending, and all submitted materials are sanitized.</span>
+              </span>
+            </label>
+          </div>
+        </div>
+
+        <div class="actions">
+          <a id="mailtoBtn" class="btn primary" href="mailto:leotyndale@gmail.com">
+            <span class="lang-zh">用邮件客户端发送准入单 →</span>
+            <span class="lang-en">Send Intake via Email →</span>
+          </a>
+          <button id="copyBtn" class="btn" type="button">
+            <span class="lang-zh">复制准入单正文</span>
+            <span class="lang-en">Copy Intake Brief</span>
+          </button>
+          <span id="statusMsg" class="status-msg" role="status" aria-live="polite"></span>
+        </div>
+
+        <pre id="briefPreview" class="preview"></pre>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 Yunpeng Li (李云鹏) · Independent Technical Advisory</span>
+      <span><a href="../">me.imuxuan.com</a> · <a href="mailto:leotyndale@gmail.com">leotyndale@gmail.com</a> · <a href="https://github.com/leotyndale" target="_blank" rel="noopener">GitHub</a></span>
+    </footer>
+  </main>
+
+  <script>
+    (function() {
+      var root = document.documentElement;
+      var saved = localStorage.getItem("pref_lang");
+      if (saved === "en" || saved === "zh") root.setAttribute("data-lang", saved);
+
+      var langToggle = document.getElementById("langToggle");
+      var tierSelect = document.getElementById("tierSelect");
+      var billingSelect = document.getElementById("billingSelect");
+      var projectAlias = document.getElementById("projectAlias");
+      var techStack = document.getElementById("techStack");
+      var contextNote = document.getElementById("contextNote");
+      var nonCompeteCheck = document.getElementById("nonCompeteCheck");
+      var briefPreview = document.getElementById("briefPreview");
+      var mailtoBtn = document.getElementById("mailtoBtn");
+      var copyBtn = document.getElementById("copyBtn");
+      var statusMsg = document.getElementById("statusMsg");
+
+      function buildBrief() {
+        var tierText = tierSelect.options[tierSelect.selectedIndex].text;
+        var billing = billingSelect.value;
+        var alias = projectAlias.value.trim() || "[Project Alias]";
+        var stack = techStack.value.trim() || "[Stack / Team Size / DAU Tier]";
+        var pains = [];
+        document.querySelectorAll('input[name="pain"]:checked').forEach(function(el) {
+          pains.push("- " + el.value);
+        });
+        if (!pains.length) pains.push("- [Specify primary technical bottleneck]");
+        var note = contextNote.value.trim() || "[Attach sanitized Perfetto trace / Gradle profile / bloat_report.md after clearance]";
+        var compliance = nonCompeteCheck.checked
+          ? "CONFIRMED (No mobility/ride-hailing/navigation/fintech; sanitized metrics only)"
+          : "PENDING CONFIRMATION";
+
+        var subject = "[B2B Arch Audit] " + alias + " - " + tierSelect.value.toUpperCase();
+        var body = [
+          "Hi Yunpeng,",
+          "",
+          "I would like to request non-compete clearance and an invoice for:",
+          "- Tier: " + tierText,
+          "- Preferred Settlement: " + billing,
+          "- Project Alias / Team: " + alias,
+          "- Primary Tech Stack: " + stack,
+          "- Non-Compete & Zero-PII Check: " + compliance,
+          "",
+          "Primary Bottlenecks:",
+          pains.join("\n"),
+          "",
+          "Sanitized Context:",
+          note
+        ].join("\n");
+
+        briefPreview.textContent = "To: leotyndale@gmail.com\nSubject: " + subject + "\n\n" + body;
+        mailtoBtn.href = "mailto:leotyndale@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+      }
+
+      langToggle.addEventListener("click", function() {
+        var next = root.getAttribute("data-lang") === "zh" ? "en" : "zh";
+        root.setAttribute("data-lang", next);
+        localStorage.setItem("pref_lang", next);
+      });
+
+      document.querySelectorAll("[data-pick-tier]").forEach(function(btn) {
+        btn.addEventListener("click", function() {
+          tierSelect.value = btn.getAttribute("data-pick-tier");
+          buildBrief();
+        });
+      });
+
+      [tierSelect, billingSelect, projectAlias, techStack, contextNote, nonCompeteCheck].forEach(function(el) {
+        el.addEventListener("input", buildBrief);
+        el.addEventListener("change", buildBrief);
+      });
+      document.querySelectorAll('input[name="pain"]').forEach(function(el) {
+        el.addEventListener("change", buildBrief);
+      });
+
+      copyBtn.addEventListener("click", function() {
+        var isZh = root.getAttribute("data-lang") === "zh";
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(briefPreview.textContent).then(function() {
+            statusMsg.textContent = isZh ? "已复制到剪贴板，可直接发往 leotyndale@gmail.com" : "Copied to clipboard — send to leotyndale@gmail.com";
+            setTimeout(function() { statusMsg.textContent = ""; }, 3500);
+          });
+        }
+      });
+
+      buildBrief();
+    })();
+  </script>
+</body>
+</html>
