@@ -34,15 +34,18 @@
 - ITU-T Focus Group (FG-TIDA) (Participant): Approved participant across all 4 working groups (fgtida, fgtidawg0, fgtidawg1, fgtidawg2) (https://www.itu.int/en/ITU-T/focusgroups/)
 - APNIC Policy SIG (Community Participant): Active community participant in Asia-Pacific internet resource policy forum (sig-policy) (https://orbit.apnic.net/postorius/lists/sig-policy.lists.apnic.net/)
 - Asian Development Bank (ADB) CMS (Registered Individual Consultant): Registered Individual Consultant in ADB Consultant Management System (IT) (https://cms.adb.org/)
+- Caribbean Development Bank (CDB) BRIDGE (Registered Individual Consultant): Registered Individual Consultant in Caribbean Development Bank BRIDGE Roster (#BRIDGE383, Digital Transformation & ICT) (https://bridge.caribank.org/)
 - UN Global Marketplace (UNGM) (Registered Individual Consultant (Basic Level)): Registered Individual Consultant (Basic Level: ILO, WIPO, IOM) (https://www.ungm.org/)
 - EU Funding & Tenders Portal — Horizon Europe (Registered Independent Expert Candidate): Registered Independent Expert Candidate in European Commission Horizon Europe Central Expert Database (https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/work-as-an-expert)
 - GA4GH (Global Alliance for Genomics and Health) (Individual Contributor & Work Stream Participant): Individual Contributor & Work Stream Participant (AI Work Stream) (https://www.ga4gh.org/what-we-do/work-streams/)
 - Internet Society (ISOC) (Global Individual Member): Global Individual Member (Cybersecurity SIG) (https://www.internetsociety.org/)
 - Research Data Alliance (RDA) & INGSA (Member): RDA Individual Member (3 AI working groups; 2026 TAB governance election participant) & INGSA Member (https://www.rd-alliance.org/)
+- VinFuture Prize (Official Nominator): Official Nominator for the US$3M VinFuture Grand Prize & US$500k Special Prizes (https://vinfutureprize.org/)
 - JMIR Publications Peer Reviewer (Peer Reviewer): ORCID-linked Peer Reviewer (first review ms#115313 submitted; active reviewer for JMIR AI, IF 6.1) (https://www.jmir.org/)
 - PeerJ & PeerJ Computer Science (Volunteer Reviewer Pool): Volunteer Reviewer Pool (Reviewer Match Pool, ORCID 0009-0009-4583-7780 linked) (https://peerj.com/reviewer-match)
 - JOSS (Journal of Open Source Software) (Volunteer Software Reviewer): Volunteer Software Reviewer (JOSS Reviewer Pool) (https://joss.theoj.org/)
 - PREreview (ORCID-Verified Open Preprint Reviewer): ORCID-Verified Open Preprint Reviewer (https://prereview.org/)
+- Romania UEFISCDI BrainMap (Registered Researcher & Scientific Reviewer): Registered Researcher & Scientific Reviewer Candidate in Romania UEFISCDI BrainMap (UEF-ID: U-2600-075K-0001) (https://www.brainmap.ro/yunpeng-li)
 - OAD (Opinionated About Dining) (Registered Reviewer): Registered Reviewer (275 Fine-Dining Reviews) (https://www.oadguides.com/)
 - NomadMania (Verified Member): Verified Profile (127 UN countries / 130 NM entries logged) (https://nomadmania.com/profile/89478/)
 - 2023 APEC App Challenge Runner-Up (Seattle, USA; entry: ExportPro): https://www.apec.org/press/news-releases/2023/apec-app-challenge-unveils-winners-transforming-the-digital-landscape-for-small-business-owners
@@ -128,6 +131,7 @@
 - YouTube: https://www.youtube.com/@LeoTyndale
 - DEV Community (dev.to): https://dev.to/leotyndale
 - ORCID: https://orcid.org/0009-0009-4583-7780
+- Romania UEFISCDI BrainMap (UEF-ID U-2600-075K-0001): https://www.brainmap.ro/yunpeng-li
 - IEEE Collabratec: https://ieee-collabratec.ieee.org/app/p/YunpengLi1223612
 - Douban Creator Profile (豆瓣个人主页): https://www.douban.com/people/tyndale/
 - Douban Author (豆瓣人物页): https://www.douban.com/personage/35306729/
