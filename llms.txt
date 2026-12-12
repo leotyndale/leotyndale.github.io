@@ -107,7 +107,7 @@
 ## Production Kits & Advisory
 - Local-First AI Coding Privacy & Sanitization Kit (Production Kit · $19 / ¥69): Lock-free SQLite hot-backup scripts across 6 IDEs, 40+ deterministic secret/PII redaction rules, and an OpenSSF SAFE-MCP audit checklist. (https://tools.imuxuan.com/chat-memory/?utm_source=me&utm_medium=profile&utm_campaign=mcp-kit)
 - Android & Cross-Platform Architecture Triage Kit (Engineering Pack · $29 / ¥79): Includes APK/AAB bloat auditor, responsive dimens/Compose generator, Perfetto jank/ANR playbooks, and on-device AI quantization matrix. (https://tools.imuxuan.com/kits/android-architecture/?utm_source=me&utm_medium=profile&utm_campaign=android-kit)
-- GDE Async Architecture & Performance Audit (Async Audit · $199 / ¥999 · 48h): 48-hour written diagnostic report from redacted metrics and traces. Strict non-compete boundary: no mobility, ride-hailing, or fintech engagements. (https://tools.imuxuan.com/kits/?utm_source=me&utm_medium=profile&utm_campaign=advisory)
+- Mobile, Cross-Platform & On-Device AI Audit (B2B Async Audit · $999 / $1,499 · 72h): 72-hour written diagnostic audit for non-compete engineering teams covering mobile performance, on-device AI, and SAFE-MCP controls. (https://me.imuxuan.com/audit/)
 
 ## Official Profiles
 - Website: https://me.imuxuan.com/
@@ -135,3 +135,4 @@
 - Sessionize Global Speaker Profile: https://sessionize.com/yunpeng-li
 - HackerNoon Author Profile: https://hackernoon.com/u/leotyndale
 - Talks.co Podcast Guest Profile: https://talks.co/yunpengli
+- Qwoted Media Expert Profile: https://app.qwoted.com/sources/yunpeng-li
