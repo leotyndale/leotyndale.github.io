@@ -36,6 +36,7 @@
 - Asian Development Bank (ADB) CMS (Registered Individual Consultant): Registered Individual Consultant in ADB Consultant Management System (IT) (https://cms.adb.org/)
 - Caribbean Development Bank (CDB) BRIDGE (Registered Individual Consultant): Registered Individual Consultant in Caribbean Development Bank BRIDGE Roster (#BRIDGE383, Digital Transformation & ICT) (https://bridge.caribank.org/)
 - African Development Bank (AfDB) SAP Fieldglass (Registered Individual Consultant): Registered Individual Consultant in African Development Bank SAP Fieldglass Consultant Portal (https://afdb1.fcp.eu.fieldglass.cloud.sap/)
+- Asian Infrastructure Investment Bank (AIIB) SAP Fieldglass (Registered Individual Consultant): Registered Individual Consultant in Asian Infrastructure Investment Bank (AIIB) SAP Fieldglass Portal (https://aiib.insitecareers.com/)
 - Caribbean Biodiversity Fund (CBF) Blue Economy Hub (Registered Expert): Registered Expert in Caribbean Biodiversity Fund Blue Economy Hub Expert Directory (Blue Innovation & Applied AI) (https://blueeconomyhub.caribbeanbiodiversityfund.org/)
 - Singapore IMDA Open Innovation Platform (OIP) (Registered Challenge Solver): Registered Global Challenge Solver on Singapore IMDA Open Innovation Platform (GenAI, Machine Learning & Cybersecurity) (https://www.openinnovation.gov.sg/)
 - UN Global Marketplace (UNGM) (Registered Individual Consultant (Basic Level)): Registered Individual Consultant (Basic Level: ILO, WIPO, IOM) (https://www.ungm.org/)
